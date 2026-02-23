@@ -1,0 +1,1157 @@
+{
+  "$schema": "https://calm.finos.org/release/1.2/meta/calm.json",
+  "unique-id": "multi-agent-reference-architecture-jan-2026",
+  "name": "Multi-Agent Reference Architecture (January 2026)",
+  "description": "A modular and governed multi-agent enterprise architecture with layered gateways, runtime controls, evaluation, and full-stack observability.",
+  "metadata": {
+    "repository-path": "Library/reference-architecture/multi-agent",
+    "source-files": [
+      "ma_ref_arch_jan_2026.md",
+      "ma_ref_arch_jan_2026.drawio",
+      "ma_ref_arch_jan_2026.svg"
+    ],
+    "generated-with": [
+      "CALM CLI",
+      "CALM AI Architecture Creation Guide",
+      "CALM AI Node Creation Guide",
+      "CALM AI Relationship Creation Guide",
+      "CALM AI Interface Creation Guide",
+      "CALM AI Flow Creation Guide",
+      "CALM AI Control Creation Guide",
+      "CALM AI Metadata Creation Guide"
+    ],
+    "generated-on": "2026-02-23"
+  },
+  "controls": {
+    "zero-trust-gateway-enforcement": {
+      "description": "All gateway interactions are authenticated, authorized, and policy-filtered before any agent, model, or MCP request is executed.",
+      "requirements": [
+        {
+          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/ma_ref_arch_jan_2026.md#agent-gateway-layer",
+          "config": {
+            "authn": "required",
+            "authz": "required",
+            "input-validation": "required",
+            "output-filtering": "required",
+            "rate-limits": "required"
+          }
+        }
+      ]
+    },
+    "human-in-the-loop-governance": {
+      "description": "High-impact actions require explicit human supervision and intervention paths.",
+      "requirements": [
+        {
+          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/ma_ref_arch_jan_2026.md#evaluation-layer",
+          "config": {
+            "approval-required-for-high-risk-actions": true,
+            "override-capability": true,
+            "escalation-supported": true
+          }
+        }
+      ]
+    },
+    "end-to-end-observability": {
+      "description": "Every layer emits telemetry to provide traceability, diagnostics, and compliance evidence.",
+      "requirements": [
+        {
+          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/ma_ref_arch_jan_2026.md#observability-layer",
+          "config": {
+            "logs": true,
+            "traces": true,
+            "metrics": true,
+            "events": true,
+            "anomaly-detection": true,
+            "cross-layer-correlation": true
+          }
+        }
+      ]
+    }
+  },
+  "nodes": [
+    {
+      "unique-id": "multi-agent-reference-architecture",
+      "node-type": "ecosystem",
+      "name": "Multi-Agent Reference Architecture",
+      "description": "Top-level container for all architecture layers."
+    },
+    {
+      "unique-id": "user-interaction-layer",
+      "node-type": "system",
+      "name": "User Interaction Layer",
+      "description": "Entry layer where users interact with applications and human oversight controls are exposed."
+    },
+    {
+      "unique-id": "user",
+      "node-type": "actor",
+      "name": "User",
+      "description": "Human or system actor that provides goals and evaluates outcomes."
+    },
+    {
+      "unique-id": "application",
+      "node-type": "webclient",
+      "name": "Application",
+      "description": "User-facing application that captures intent, submits requests, and returns responses."
+    },
+    {
+      "unique-id": "agent-gateway-layer",
+      "node-type": "system",
+      "name": "Agent Gateway Layer",
+      "description": "Policy-governed ingress layer for agent discovery and request routing."
+    },
+    {
+      "unique-id": "agent-registry",
+      "node-type": "service",
+      "name": "Agent Registry",
+      "description": "Catalog of available agents, skills, and lifecycle metadata."
+    },
+    {
+      "unique-id": "agent-gateway",
+      "node-type": "service",
+      "name": "Gateway",
+      "description": "Routes validated requests to the right agent runtime path."
+    },
+    {
+      "unique-id": "agent-gateway-guardrails",
+      "node-type": "service",
+      "name": "Guardrails and Policies",
+      "description": "Zero-trust enforcement for authentication, authorization, filtering, and policy checks."
+    },
+    {
+      "unique-id": "agent-layer",
+      "node-type": "system",
+      "name": "Agent Layer",
+      "description": "Core agentic execution layer containing collaboration patterns and the unified runtime."
+    },
+    {
+      "unique-id": "agent-collaboration-patterns",
+      "node-type": "service",
+      "name": "Agent Collaboration Patterns",
+      "description": "Reusable decomposition and routing strategies for multi-agent orchestration."
+    },
+    {
+      "unique-id": "supervisor-worker-pattern",
+      "node-type": "service",
+      "name": "Supervisor / Worker",
+      "description": "A supervisory agent decomposes work and orchestrates specialist workers."
+    },
+    {
+      "unique-id": "skills-based-routing-pattern",
+      "node-type": "service",
+      "name": "Skills-Based Routing",
+      "description": "Requests are dispatched to agents that satisfy required capabilities."
+    },
+    {
+      "unique-id": "agent-as-a-tool-pattern",
+      "node-type": "service",
+      "name": "Agent as a Tool",
+      "description": "Agents invoke peer agents as callable specialist tools."
+    },
+    {
+      "unique-id": "unified-agent-runtime",
+      "node-type": "service",
+      "name": "Unified Agent Runtime",
+      "description": "Sandboxed runtime for stateful, secure, and adaptive agent execution."
+    },
+    {
+      "unique-id": "runtime-state-management",
+      "node-type": "service",
+      "name": "State Management",
+      "description": "Maintains task execution state to support pause, resume, and handoff."
+    },
+    {
+      "unique-id": "runtime-secure-execution",
+      "node-type": "service",
+      "name": "Secure Execution",
+      "description": "Intercepts and validates tool calls and credentials in a constrained runtime."
+    },
+    {
+      "unique-id": "runtime-collaboration-handoff",
+      "node-type": "service",
+      "name": "Collaboration/Handoff",
+      "description": "Coordinates multi-agent exchanges through shared state and continuity."
+    },
+    {
+      "unique-id": "runtime-adaptive-learning",
+      "node-type": "service",
+      "name": "Adaptive Learning",
+      "description": "Uses feedback to improve prompts, configurations, and tool-selection behavior."
+    },
+    {
+      "unique-id": "workspace-file-system",
+      "node-type": "data-asset",
+      "name": "Workspace File System",
+      "description": "Sandboxed persistent storage used by agents for larger working artifacts."
+    },
+    {
+      "unique-id": "tools-layer",
+      "node-type": "service",
+      "name": "Tools Layer",
+      "description": "Trusted built-in tool collection exposed to the runtime."
+    },
+    {
+      "unique-id": "mcp-client-tool",
+      "node-type": "service",
+      "name": "MCP Client",
+      "description": "Secure bridge from runtime to approved external MCP services."
+    },
+    {
+      "unique-id": "shell-tool",
+      "node-type": "service",
+      "name": "Shell Tool",
+      "description": "Sandboxed shell command execution capability."
+    },
+    {
+      "unique-id": "io-tool",
+      "node-type": "service",
+      "name": "I/O Tool",
+      "description": "Workspace file read/write capability."
+    },
+    {
+      "unique-id": "web-search-tool",
+      "node-type": "service",
+      "name": "Web Search Tool",
+      "description": "Integrated web retrieval capability for external information."
+    },
+    {
+      "unique-id": "short-term-memory",
+      "node-type": "service",
+      "name": "Short-Term Memory",
+      "description": "Manages immediate context for active reasoning loops."
+    },
+    {
+      "unique-id": "in-session-context-manager",
+      "node-type": "service",
+      "name": "In-Session Context Manager",
+      "description": "Applies trimming and summarization for context length, latency, and cost control."
+    },
+    {
+      "unique-id": "long-term-memory",
+      "node-type": "database",
+      "name": "Long-Term Memory",
+      "description": "Durable memory for cross-session continuity and personalization."
+    },
+    {
+      "unique-id": "session-summaries",
+      "node-type": "data-asset",
+      "name": "Session Summaries",
+      "description": "Stored summaries of prior sessions for future context."
+    },
+    {
+      "unique-id": "user-task-personalization",
+      "node-type": "data-asset",
+      "name": "User/Task Personalization",
+      "description": "Persisted user and task preferences to tailor behavior."
+    },
+    {
+      "unique-id": "knowledge-layer",
+      "node-type": "system",
+      "name": "Knowledge Layer",
+      "description": "Grounding and retrieval layer for structured and unstructured enterprise knowledge."
+    },
+    {
+      "unique-id": "source-bases",
+      "node-type": "data-asset",
+      "name": "Source Bases",
+      "description": "Authoritative internal and external repositories used for grounding."
+    },
+    {
+      "unique-id": "vector-databases",
+      "node-type": "database",
+      "name": "Vector DBs",
+      "description": "Semantic retrieval stores for embedding-based search and grounding."
+    },
+    {
+      "unique-id": "llm-layer",
+      "node-type": "system",
+      "name": "LLM Layer",
+      "description": "Governed model access layer for inference routing and policy enforcement."
+    },
+    {
+      "unique-id": "model-registry",
+      "node-type": "service",
+      "name": "Model Registry",
+      "description": "Catalog of approved model versions, constraints, and lifecycle states."
+    },
+    {
+      "unique-id": "llm-gateway",
+      "node-type": "service",
+      "name": "LLM Gateway",
+      "description": "Inference routing and standardization endpoint for model calls."
+    },
+    {
+      "unique-id": "llm-guardrails",
+      "node-type": "service",
+      "name": "LLM Guardrails and Policies",
+      "description": "Pre- and post-inference safety, policy, and access control checks."
+    },
+    {
+      "unique-id": "llm-zoo",
+      "node-type": "ecosystem",
+      "name": "LLM Zoo",
+      "description": "Collection of approved internal and external model endpoints."
+    },
+    {
+      "unique-id": "mcp-layer",
+      "node-type": "system",
+      "name": "MCP Layer",
+      "description": "Governed MCP connectivity layer for enterprise tool and service access."
+    },
+    {
+      "unique-id": "mcp-server-registry",
+      "node-type": "service",
+      "name": "MCP Server Registry",
+      "description": "Catalog of approved MCP servers, capabilities, and constraints."
+    },
+    {
+      "unique-id": "mcp-gateway",
+      "node-type": "service",
+      "name": "MCP Gateway",
+      "description": "Connection routing and policy-managed ingress to MCP servers."
+    },
+    {
+      "unique-id": "mcp-guardrails",
+      "node-type": "service",
+      "name": "MCP Guardrails and Policies",
+      "description": "Authorization, parameter, and policy checks for MCP interactions."
+    },
+    {
+      "unique-id": "mcp-zoo",
+      "node-type": "ecosystem",
+      "name": "MCP Zoo",
+      "description": "Approved set of external MCP servers and enterprise tool providers."
+    },
+    {
+      "unique-id": "evaluation-layer",
+      "node-type": "system",
+      "name": "Evaluation Layer",
+      "description": "Continuous quality, supervision, and runtime safety oversight layer."
+    },
+    {
+      "unique-id": "feedback-engine",
+      "node-type": "service",
+      "name": "Feedback Engine",
+      "description": "Aggregates user, evaluator, and automated quality signals."
+    },
+    {
+      "unique-id": "human-supervision",
+      "node-type": "actor",
+      "name": "Human Supervision",
+      "description": "Human reviewer role for approvals, corrections, and override workflows."
+    },
+    {
+      "unique-id": "runtime-protection",
+      "node-type": "service",
+      "name": "Runtime Protection",
+      "description": "Real-time detection and prevention of unsafe or non-compliant execution."
+    },
+    {
+      "unique-id": "observability-layer",
+      "node-type": "system",
+      "name": "Observability Layer",
+      "description": "Cross-layer telemetry ingestion and analysis for operational transparency."
+    },
+    {
+      "unique-id": "logs",
+      "node-type": "service",
+      "name": "Logs",
+      "description": "Structured and unstructured event logging for audit and debugging."
+    },
+    {
+      "unique-id": "traces",
+      "node-type": "service",
+      "name": "Traces",
+      "description": "Distributed request tracing across layers and components."
+    },
+    {
+      "unique-id": "metrics",
+      "node-type": "service",
+      "name": "Metrics",
+      "description": "Latency, throughput, error, and resource telemetry."
+    },
+    {
+      "unique-id": "events",
+      "node-type": "service",
+      "name": "Events",
+      "description": "Policy, routing, and lifecycle events for monitoring and automation."
+    },
+    {
+      "unique-id": "anomaly-detection",
+      "node-type": "service",
+      "name": "Anomaly Detection",
+      "description": "Detection of unexpected operational or behavioral patterns."
+    },
+    {
+      "unique-id": "correlation-engine",
+      "node-type": "service",
+      "name": "Correlation Engine",
+      "description": "Cross-signal analysis to connect symptoms, causes, and impacts."
+    }
+  ],
+  "relationships": [
+    {
+      "unique-id": "rel-architecture-composed-of-layers",
+      "description": "Defines the architecture as a set of layered capability domains.",
+      "relationship-type": {
+        "composed-of": {
+          "container": "multi-agent-reference-architecture",
+          "nodes": [
+            "user-interaction-layer",
+            "agent-gateway-layer",
+            "agent-layer",
+            "knowledge-layer",
+            "llm-layer",
+            "mcp-layer",
+            "evaluation-layer",
+            "observability-layer"
+          ]
+        }
+      }
+    },
+    {
+      "unique-id": "rel-user-interaction-layer-composed-of",
+      "description": "Groups user-facing interaction components.",
+      "relationship-type": {
+        "composed-of": {
+          "container": "user-interaction-layer",
+          "nodes": [
+            "user",
+            "application"
+          ]
+        }
+      }
+    },
+    {
+      "unique-id": "rel-agent-gateway-layer-composed-of",
+      "description": "Groups agent ingress and policy enforcement components.",
+      "relationship-type": {
+        "composed-of": {
+          "container": "agent-gateway-layer",
+          "nodes": [
+            "agent-registry",
+            "agent-gateway",
+            "agent-gateway-guardrails"
+          ]
+        }
+      }
+    },
+    {
+      "unique-id": "rel-agent-layer-composed-of",
+      "description": "Groups core orchestration and execution components in the agent layer.",
+      "relationship-type": {
+        "composed-of": {
+          "container": "agent-layer",
+          "nodes": [
+            "agent-collaboration-patterns",
+            "unified-agent-runtime"
+          ]
+        }
+      }
+    },
+    {
+      "unique-id": "rel-agent-collaboration-patterns-composed-of",
+      "description": "Enumerates supported agent collaboration strategies.",
+      "relationship-type": {
+        "composed-of": {
+          "container": "agent-collaboration-patterns",
+          "nodes": [
+            "supervisor-worker-pattern",
+            "skills-based-routing-pattern",
+            "agent-as-a-tool-pattern"
+          ]
+        }
+      }
+    },
+    {
+      "unique-id": "rel-unified-agent-runtime-composed-of",
+      "description": "Defines functional runtime subsystems and embedded capabilities.",
+      "relationship-type": {
+        "composed-of": {
+          "container": "unified-agent-runtime",
+          "nodes": [
+            "runtime-state-management",
+            "runtime-secure-execution",
+            "runtime-collaboration-handoff",
+            "runtime-adaptive-learning",
+            "workspace-file-system",
+            "tools-layer",
+            "short-term-memory",
+            "long-term-memory"
+          ]
+        }
+      }
+    },
+    {
+      "unique-id": "rel-tools-layer-composed-of",
+      "description": "Groups built-in runtime tools.",
+      "relationship-type": {
+        "composed-of": {
+          "container": "tools-layer",
+          "nodes": [
+            "mcp-client-tool",
+            "shell-tool",
+            "io-tool",
+            "web-search-tool"
+          ]
+        }
+      }
+    },
+    {
+      "unique-id": "rel-short-term-memory-composed-of",
+      "description": "Defines short-term memory context management internals.",
+      "relationship-type": {
+        "composed-of": {
+          "container": "short-term-memory",
+          "nodes": [
+            "in-session-context-manager"
+          ]
+        }
+      }
+    },
+    {
+      "unique-id": "rel-long-term-memory-composed-of",
+      "description": "Defines durable memory stores for continuity and personalization.",
+      "relationship-type": {
+        "composed-of": {
+          "container": "long-term-memory",
+          "nodes": [
+            "session-summaries",
+            "user-task-personalization"
+          ]
+        }
+      }
+    },
+    {
+      "unique-id": "rel-knowledge-layer-composed-of",
+      "description": "Groups enterprise grounding data stores.",
+      "relationship-type": {
+        "composed-of": {
+          "container": "knowledge-layer",
+          "nodes": [
+            "source-bases",
+            "vector-databases"
+          ]
+        }
+      }
+    },
+    {
+      "unique-id": "rel-llm-layer-composed-of",
+      "description": "Groups model governance, routing, and model provider inventory.",
+      "relationship-type": {
+        "composed-of": {
+          "container": "llm-layer",
+          "nodes": [
+            "model-registry",
+            "llm-gateway",
+            "llm-guardrails",
+            "llm-zoo"
+          ]
+        }
+      }
+    },
+    {
+      "unique-id": "rel-mcp-layer-composed-of",
+      "description": "Groups MCP governance and external MCP provider inventory.",
+      "relationship-type": {
+        "composed-of": {
+          "container": "mcp-layer",
+          "nodes": [
+            "mcp-server-registry",
+            "mcp-gateway",
+            "mcp-guardrails",
+            "mcp-zoo"
+          ]
+        }
+      }
+    },
+    {
+      "unique-id": "rel-evaluation-layer-composed-of",
+      "description": "Groups quality and safety supervision capabilities.",
+      "relationship-type": {
+        "composed-of": {
+          "container": "evaluation-layer",
+          "nodes": [
+            "feedback-engine",
+            "human-supervision",
+            "runtime-protection"
+          ]
+        }
+      }
+    },
+    {
+      "unique-id": "rel-observability-layer-composed-of",
+      "description": "Groups telemetry analysis and correlation capabilities.",
+      "relationship-type": {
+        "composed-of": {
+          "container": "observability-layer",
+          "nodes": [
+            "logs",
+            "traces",
+            "metrics",
+            "events",
+            "anomaly-detection",
+            "correlation-engine"
+          ]
+        }
+      }
+    },
+    {
+      "unique-id": "rel-user-interacts-with-application",
+      "description": "Users provide objectives and receive outcomes through the application.",
+      "relationship-type": {
+        "interacts": {
+          "actor": "user",
+          "nodes": [
+            "application"
+          ]
+        }
+      }
+    },
+    {
+      "unique-id": "rel-application-submits-request-to-agent-gateway",
+      "description": "The application forwards user tasks for governed agent routing.",
+      "relationship-type": {
+        "connects": {
+          "source": {
+            "node": "application"
+          },
+          "destination": {
+            "node": "agent-gateway"
+          }
+        }
+      },
+      "protocol": "HTTPS"
+    },
+    {
+      "unique-id": "rel-agent-gateway-discovers-agents-in-registry",
+      "description": "The gateway queries the registry for target agent capabilities and versions.",
+      "relationship-type": {
+        "connects": {
+          "source": {
+            "node": "agent-gateway"
+          },
+          "destination": {
+            "node": "agent-registry"
+          }
+        }
+      },
+      "protocol": "HTTPS"
+    },
+    {
+      "unique-id": "rel-agent-gateway-applies-guardrails",
+      "description": "Gateway requests are checked against zero-trust and policy controls.",
+      "relationship-type": {
+        "connects": {
+          "source": {
+            "node": "agent-gateway"
+          },
+          "destination": {
+            "node": "agent-gateway-guardrails"
+          }
+        }
+      },
+      "protocol": "HTTPS"
+    },
+    {
+      "unique-id": "rel-agent-gateway-routes-to-unified-runtime",
+      "description": "Validated requests are routed into the unified runtime.",
+      "relationship-type": {
+        "connects": {
+          "source": {
+            "node": "agent-gateway"
+          },
+          "destination": {
+            "node": "unified-agent-runtime"
+          }
+        }
+      },
+      "protocol": "mTLS"
+    },
+    {
+      "unique-id": "rel-unified-runtime-queries-source-bases",
+      "description": "The runtime retrieves authoritative enterprise knowledge artifacts.",
+      "relationship-type": {
+        "connects": {
+          "source": {
+            "node": "unified-agent-runtime"
+          },
+          "destination": {
+            "node": "source-bases"
+          }
+        }
+      },
+      "protocol": "HTTPS"
+    },
+    {
+      "unique-id": "rel-unified-runtime-queries-vector-databases",
+      "description": "The runtime performs semantic retrieval over vectorized corpora.",
+      "relationship-type": {
+        "connects": {
+          "source": {
+            "node": "unified-agent-runtime"
+          },
+          "destination": {
+            "node": "vector-databases"
+          }
+        }
+      },
+      "protocol": "HTTPS"
+    },
+    {
+      "unique-id": "rel-unified-runtime-calls-llm-gateway",
+      "description": "The runtime sends inference requests through the governed LLM gateway.",
+      "relationship-type": {
+        "connects": {
+          "source": {
+            "node": "unified-agent-runtime"
+          },
+          "destination": {
+            "node": "llm-gateway"
+          }
+        }
+      },
+      "protocol": "HTTPS"
+    },
+    {
+      "unique-id": "rel-model-registry-feeds-llm-gateway",
+      "description": "Approved model inventory and policy metadata are consumed by the LLM gateway.",
+      "relationship-type": {
+        "connects": {
+          "source": {
+            "node": "model-registry"
+          },
+          "destination": {
+            "node": "llm-gateway"
+          }
+        }
+      },
+      "protocol": "HTTPS"
+    },
+    {
+      "unique-id": "rel-llm-gateway-enforces-guardrails",
+      "description": "LLM requests and outputs are filtered by LLM-specific guardrails.",
+      "relationship-type": {
+        "connects": {
+          "source": {
+            "node": "llm-gateway"
+          },
+          "destination": {
+            "node": "llm-guardrails"
+          }
+        }
+      },
+      "protocol": "HTTPS"
+    },
+    {
+      "unique-id": "rel-llm-gateway-calls-llm-zoo",
+      "description": "The LLM gateway routes inference calls to approved model providers.",
+      "relationship-type": {
+        "connects": {
+          "source": {
+            "node": "llm-gateway"
+          },
+          "destination": {
+            "node": "llm-zoo"
+          }
+        }
+      },
+      "protocol": "HTTPS"
+    },
+    {
+      "unique-id": "rel-unified-runtime-uses-mcp-client",
+      "description": "The runtime uses the MCP client to access externally hosted MCP capabilities.",
+      "relationship-type": {
+        "connects": {
+          "source": {
+            "node": "unified-agent-runtime"
+          },
+          "destination": {
+            "node": "mcp-client-tool"
+          }
+        }
+      },
+      "protocol": "mTLS"
+    },
+    {
+      "unique-id": "rel-mcp-client-calls-mcp-gateway",
+      "description": "MCP tool calls are routed through the MCP gateway.",
+      "relationship-type": {
+        "connects": {
+          "source": {
+            "node": "mcp-client-tool"
+          },
+          "destination": {
+            "node": "mcp-gateway"
+          }
+        }
+      },
+      "protocol": "mTLS"
+    },
+    {
+      "unique-id": "rel-mcp-registry-feeds-mcp-gateway",
+      "description": "MCP server inventory and policies are consumed by the MCP gateway.",
+      "relationship-type": {
+        "connects": {
+          "source": {
+            "node": "mcp-server-registry"
+          },
+          "destination": {
+            "node": "mcp-gateway"
+          }
+        }
+      },
+      "protocol": "HTTPS"
+    },
+    {
+      "unique-id": "rel-mcp-gateway-enforces-guardrails",
+      "description": "MCP gateway requests are checked against MCP policy and auth controls.",
+      "relationship-type": {
+        "connects": {
+          "source": {
+            "node": "mcp-gateway"
+          },
+          "destination": {
+            "node": "mcp-guardrails"
+          }
+        }
+      },
+      "protocol": "mTLS"
+    },
+    {
+      "unique-id": "rel-mcp-gateway-calls-mcp-zoo",
+      "description": "The MCP gateway connects to approved MCP servers and tools.",
+      "relationship-type": {
+        "connects": {
+          "source": {
+            "node": "mcp-gateway"
+          },
+          "destination": {
+            "node": "mcp-zoo"
+          }
+        }
+      },
+      "protocol": "mTLS"
+    },
+    {
+      "unique-id": "rel-unified-runtime-sends-feedback-signals",
+      "description": "Execution outcomes are emitted to the feedback engine for quality assessment.",
+      "relationship-type": {
+        "connects": {
+          "source": {
+            "node": "unified-agent-runtime"
+          },
+          "destination": {
+            "node": "feedback-engine"
+          }
+        }
+      },
+      "protocol": "HTTPS"
+    },
+    {
+      "unique-id": "rel-unified-runtime-monitored-by-runtime-protection",
+      "description": "Runtime behavior is monitored for policy and safety violations.",
+      "relationship-type": {
+        "connects": {
+          "source": {
+            "node": "unified-agent-runtime"
+          },
+          "destination": {
+            "node": "runtime-protection"
+          }
+        }
+      },
+      "protocol": "HTTPS"
+    },
+    {
+      "unique-id": "rel-feedback-engine-updates-adaptive-learning",
+      "description": "Feedback signals are used to improve adaptive learning behaviors.",
+      "relationship-type": {
+        "connects": {
+          "source": {
+            "node": "feedback-engine"
+          },
+          "destination": {
+            "node": "runtime-adaptive-learning"
+          }
+        }
+      },
+      "protocol": "HTTPS"
+    },
+    {
+      "unique-id": "rel-human-supervision-reviews-application-output",
+      "description": "Human reviewers inspect or override application-presented outputs.",
+      "relationship-type": {
+        "interacts": {
+          "actor": "human-supervision",
+          "nodes": [
+            "application"
+          ]
+        }
+      }
+    },
+    {
+      "unique-id": "rel-unified-runtime-returns-response-to-application",
+      "description": "The runtime returns composed and validated results to the application.",
+      "relationship-type": {
+        "connects": {
+          "source": {
+            "node": "unified-agent-runtime"
+          },
+          "destination": {
+            "node": "application"
+          }
+        }
+      },
+      "protocol": "HTTPS"
+    },
+    {
+      "unique-id": "rel-user-interaction-emits-observability-data",
+      "description": "User-facing interactions emit operational telemetry.",
+      "relationship-type": {
+        "connects": {
+          "source": {
+            "node": "application"
+          },
+          "destination": {
+            "node": "observability-layer"
+          }
+        }
+      },
+      "protocol": "HTTPS"
+    },
+    {
+      "unique-id": "rel-agent-gateway-emits-observability-data",
+      "description": "Gateway routing and policy decisions are emitted to observability.",
+      "relationship-type": {
+        "connects": {
+          "source": {
+            "node": "agent-gateway"
+          },
+          "destination": {
+            "node": "observability-layer"
+          }
+        }
+      },
+      "protocol": "HTTPS"
+    },
+    {
+      "unique-id": "rel-agent-runtime-emits-observability-data",
+      "description": "Agent execution traces and metrics are emitted to observability.",
+      "relationship-type": {
+        "connects": {
+          "source": {
+            "node": "unified-agent-runtime"
+          },
+          "destination": {
+            "node": "observability-layer"
+          }
+        }
+      },
+      "protocol": "HTTPS"
+    },
+    {
+      "unique-id": "rel-knowledge-layer-emits-observability-data",
+      "description": "Knowledge retrieval metrics and traces are emitted to observability.",
+      "relationship-type": {
+        "connects": {
+          "source": {
+            "node": "knowledge-layer"
+          },
+          "destination": {
+            "node": "observability-layer"
+          }
+        }
+      },
+      "protocol": "HTTPS"
+    },
+    {
+      "unique-id": "rel-llm-layer-emits-observability-data",
+      "description": "Model routing and inference telemetry are emitted to observability.",
+      "relationship-type": {
+        "connects": {
+          "source": {
+            "node": "llm-layer"
+          },
+          "destination": {
+            "node": "observability-layer"
+          }
+        }
+      },
+      "protocol": "HTTPS"
+    },
+    {
+      "unique-id": "rel-mcp-layer-emits-observability-data",
+      "description": "MCP connectivity and tool invocation telemetry are emitted to observability.",
+      "relationship-type": {
+        "connects": {
+          "source": {
+            "node": "mcp-layer"
+          },
+          "destination": {
+            "node": "observability-layer"
+          }
+        }
+      },
+      "protocol": "HTTPS"
+    },
+    {
+      "unique-id": "rel-evaluation-layer-emits-observability-data",
+      "description": "Feedback, supervision, and runtime protection signals are emitted to observability.",
+      "relationship-type": {
+        "connects": {
+          "source": {
+            "node": "evaluation-layer"
+          },
+          "destination": {
+            "node": "observability-layer"
+          }
+        }
+      },
+      "protocol": "HTTPS"
+    }
+  ],
+  "flows": [
+    {
+      "unique-id": "user-request-execution-flow",
+      "name": "User Request Execution Flow",
+      "description": "End-to-end request processing flow from user intent capture through governed runtime execution and response delivery.",
+      "transitions": [
+        {
+          "relationship-unique-id": "rel-user-interacts-with-application",
+          "sequence-number": 1,
+          "description": "User submits intent and context via application.",
+          "direction": "source-to-destination"
+        },
+        {
+          "relationship-unique-id": "rel-application-submits-request-to-agent-gateway",
+          "sequence-number": 2,
+          "description": "Application forwards request to the agent gateway.",
+          "direction": "source-to-destination"
+        },
+        {
+          "relationship-unique-id": "rel-agent-gateway-applies-guardrails",
+          "sequence-number": 3,
+          "description": "Gateway enforces zero-trust and policy controls.",
+          "direction": "source-to-destination"
+        },
+        {
+          "relationship-unique-id": "rel-agent-gateway-discovers-agents-in-registry",
+          "sequence-number": 4,
+          "description": "Gateway discovers suitable agents and capabilities.",
+          "direction": "source-to-destination"
+        },
+        {
+          "relationship-unique-id": "rel-agent-gateway-routes-to-unified-runtime",
+          "sequence-number": 5,
+          "description": "Validated request is routed into runtime execution.",
+          "direction": "source-to-destination"
+        },
+        {
+          "relationship-unique-id": "rel-unified-runtime-queries-source-bases",
+          "sequence-number": 6,
+          "description": "Runtime retrieves authoritative source material.",
+          "direction": "source-to-destination"
+        },
+        {
+          "relationship-unique-id": "rel-unified-runtime-queries-vector-databases",
+          "sequence-number": 7,
+          "description": "Runtime performs semantic retrieval for grounding.",
+          "direction": "source-to-destination"
+        },
+        {
+          "relationship-unique-id": "rel-unified-runtime-calls-llm-gateway",
+          "sequence-number": 8,
+          "description": "Runtime requests governed model inference.",
+          "direction": "source-to-destination"
+        },
+        {
+          "relationship-unique-id": "rel-llm-gateway-calls-llm-zoo",
+          "sequence-number": 9,
+          "description": "LLM gateway routes request to approved model endpoints.",
+          "direction": "source-to-destination"
+        },
+        {
+          "relationship-unique-id": "rel-unified-runtime-uses-mcp-client",
+          "sequence-number": 10,
+          "description": "Runtime invokes external tool path through MCP client.",
+          "direction": "source-to-destination"
+        },
+        {
+          "relationship-unique-id": "rel-mcp-client-calls-mcp-gateway",
+          "sequence-number": 11,
+          "description": "MCP client submits request through MCP gateway.",
+          "direction": "source-to-destination"
+        },
+        {
+          "relationship-unique-id": "rel-mcp-gateway-calls-mcp-zoo",
+          "sequence-number": 12,
+          "description": "MCP gateway routes call to approved MCP servers.",
+          "direction": "source-to-destination"
+        },
+        {
+          "relationship-unique-id": "rel-unified-runtime-returns-response-to-application",
+          "sequence-number": 13,
+          "description": "Runtime returns response payload to application.",
+          "direction": "source-to-destination"
+        },
+        {
+          "relationship-unique-id": "rel-user-interacts-with-application",
+          "sequence-number": 14,
+          "description": "Application presents the final output to user.",
+          "direction": "destination-to-source"
+        }
+      ],
+      "metadata": {
+        "primary-objective": "Secure and governed multi-agent task execution",
+        "includes-human-supervision": "optional-based-on-risk"
+      }
+    },
+    {
+      "unique-id": "safety-evaluation-and-learning-flow",
+      "name": "Safety, Evaluation, and Learning Flow",
+      "description": "Continuous oversight and improvement loop for runtime safety, quality, and observability.",
+      "transitions": [
+        {
+          "relationship-unique-id": "rel-unified-runtime-monitored-by-runtime-protection",
+          "sequence-number": 1,
+          "description": "Runtime protection monitors in-flight execution behavior.",
+          "direction": "source-to-destination"
+        },
+        {
+          "relationship-unique-id": "rel-unified-runtime-sends-feedback-signals",
+          "sequence-number": 2,
+          "description": "Execution signals are sent to feedback engine.",
+          "direction": "source-to-destination"
+        },
+        {
+          "relationship-unique-id": "rel-feedback-engine-updates-adaptive-learning",
+          "sequence-number": 3,
+          "description": "Feedback updates adaptive learning behavior in runtime.",
+          "direction": "source-to-destination"
+        },
+        {
+          "relationship-unique-id": "rel-human-supervision-reviews-application-output",
+          "sequence-number": 4,
+          "description": "Human supervisors review or override sensitive outcomes.",
+          "direction": "source-to-destination"
+        },
+        {
+          "relationship-unique-id": "rel-agent-runtime-emits-observability-data",
+          "sequence-number": 5,
+          "description": "Runtime emits telemetry to observability.",
+          "direction": "source-to-destination"
+        },
+        {
+          "relationship-unique-id": "rel-evaluation-layer-emits-observability-data",
+          "sequence-number": 6,
+          "description": "Evaluation and protection telemetry is correlated with runtime data.",
+          "direction": "source-to-destination"
+        }
+      ],
+      "metadata": {
+        "primary-objective": "Maintain safety, quality, and compliance",
+        "supports-adaptive-learning": true
+      }
+    }
+  ]
+}

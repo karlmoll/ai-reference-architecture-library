@@ -1,0 +1,853 @@
+{
+  "$schema": "https://calm.finos.org/release/1.2/meta/calm.json",
+  "unique-id": "multi-agent-maestro-threat-model-jan-2026",
+  "name": "MAESTRO Threat Model for Multi-Agent Reference Architecture (January 2026)",
+  "description": "Threat-model architecture describing 24 threats across 8 layers and their mitigation alignment to 27 MAESTRO controls.",
+  "metadata": {
+    "repository-path": "Library/reference-architecture/multi-agent",
+    "source-files": [
+      "tm_ma_ref_arch_jan_2026.md",
+      "tm_ma_ref_arch_feb_2026.drawio",
+      "ma_ref_arch_jan_2026.md"
+    ],
+    "generated-with": [
+      "CALM CLI",
+      "CALM AI Architecture Creation Guide",
+      "CALM AI Node Creation Guide",
+      "CALM AI Relationship Creation Guide",
+      "CALM AI Control Creation Guide",
+      "CALM AI Metadata Creation Guide"
+    ],
+    "generated-on": "2026-02-23",
+    "threat-count": 24,
+    "control-count": 27,
+    "layer-count": 8
+  },
+  "controls": {
+    "C1": {
+      "description": "Implement input validation libraries and custom rules in the application layer",
+      "requirements": [
+        {
+          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
+          "config": {
+            "control-id": "C1",
+            "framework": "MAESTRO",
+            "status": "recommended"
+          }
+        }
+      ]
+    },
+    "C2": {
+      "description": "Use a specialized AI security tool, integrated as part of a gateway (Agent, MCP, or LLM gateway) or as a standalone firewall, to inspect, validate and sanitize prompts and responses for content based threats",
+      "requirements": [
+        {
+          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
+          "config": {
+            "control-id": "C2",
+            "framework": "MAESTRO",
+            "status": "recommended"
+          }
+        }
+      ]
+    },
+    "C3": {
+      "description": "Design workflows to require human approval for high risk actions",
+      "requirements": [
+        {
+          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
+          "config": {
+            "control-id": "C3",
+            "framework": "MAESTRO",
+            "status": "recommended"
+          }
+        }
+      ]
+    },
+    "C4": {
+      "description": "Integrate with an enterprise Identity Provider (IDP) enforcing Multi-Factor Authentication (MFA)",
+      "requirements": [
+        {
+          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
+          "config": {
+            "control-id": "C4",
+            "framework": "MAESTRO",
+            "status": "recommended"
+          }
+        }
+      ]
+    },
+    "C5": {
+      "description": "Feed user activity and agent logs into a security analytics platform (SIEM) for behavioral analytics and anomaly detection",
+      "requirements": [
+        {
+          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
+          "config": {
+            "control-id": "C5",
+            "framework": "MAESTRO",
+            "status": "recommended"
+          }
+        }
+      ]
+    },
+    "C6": {
+      "description": "Configure rate limiting and throttling on API endpoints",
+      "requirements": [
+        {
+          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
+          "config": {
+            "control-id": "C6",
+            "framework": "MAESTRO",
+            "status": "recommended"
+          }
+        }
+      ]
+    },
+    "C7": {
+      "description": "Deploy a Web Application Firewall (WAF) with rulesets to block common attack vectors",
+      "requirements": [
+        {
+          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
+          "config": {
+            "control-id": "C7",
+            "framework": "MAESTRO",
+            "status": "recommended"
+          }
+        }
+      ]
+    },
+    "C8": {
+      "description": "Use a Policy-as-Code engine to enforce Attribute based access control (ABAC) policies for write access",
+      "requirements": [
+        {
+          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
+          "config": {
+            "control-id": "C8",
+            "framework": "MAESTRO",
+            "status": "recommended"
+          }
+        }
+      ]
+    },
+    "C9": {
+      "description": "Log all critical changes to a centralized, write once, read many (WORM) system",
+      "requirements": [
+        {
+          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
+          "config": {
+            "control-id": "C9",
+            "framework": "MAESTRO",
+            "status": "recommended"
+          }
+        }
+      ]
+    },
+    "C10": {
+      "description": "Implement automated configuration scanning to detect unauthorized changes",
+      "requirements": [
+        {
+          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
+          "config": {
+            "control-id": "C10",
+            "framework": "MAESTRO",
+            "status": "recommended"
+          }
+        }
+      ]
+    },
+    "C11": {
+      "description": "Use platform native network policies (Kubernetes network policies, Security groups) to enforce micro segmentation",
+      "requirements": [
+        {
+          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
+          "config": {
+            "control-id": "C11",
+            "framework": "MAESTRO",
+            "status": "recommended"
+          }
+        }
+      ]
+    },
+    "C12": {
+      "description": "Enforce mutual TLS (mTLS) for all connections using strong, verifiable workload identities (SPIFFE SVIDs)",
+      "requirements": [
+        {
+          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
+          "config": {
+            "control-id": "C12",
+            "framework": "MAESTRO",
+            "status": "recommended"
+          }
+        }
+      ]
+    },
+    "C13": {
+      "description": "Manage and version control all security policies (for authorization, content, behavior) as code in a version control system (Git)",
+      "requirements": [
+        {
+          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
+          "config": {
+            "control-id": "C13",
+            "framework": "MAESTRO",
+            "status": "recommended"
+          }
+        }
+      ]
+    },
+    "C14": {
+      "description": "Use sandboxing or containerization technologies to isolate agent processes and tool execution",
+      "requirements": [
+        {
+          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
+          "config": {
+            "control-id": "C14",
+            "framework": "MAESTRO",
+            "status": "recommended"
+          }
+        }
+      ]
+    },
+    "C15": {
+      "description": "Implement runtime monitoring to detect and alert on anomalous agent behavior or goal deviation",
+      "requirements": [
+        {
+          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
+          "config": {
+            "control-id": "C15",
+            "framework": "MAESTRO",
+            "status": "recommended"
+          }
+        }
+      ]
+    },
+    "C16": {
+      "description": "Ensure child agents are created with a scoped, delegated workload identity and a subset of the parent's permissions",
+      "requirements": [
+        {
+          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
+          "config": {
+            "control-id": "C16",
+            "framework": "MAESTRO",
+            "status": "recommended"
+          }
+        }
+      ]
+    },
+    "C17": {
+      "description": "Grant Just-in-Time (JIT), task scoped permission for tool execution",
+      "requirements": [
+        {
+          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
+          "config": {
+            "control-id": "C17",
+            "framework": "MAESTRO",
+            "status": "recommended"
+          }
+        }
+      ]
+    },
+    "C18": {
+      "description": "Implement automated data validation and sanitization pipelines for knowledge sources",
+      "requirements": [
+        {
+          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
+          "config": {
+            "control-id": "C18",
+            "framework": "MAESTRO",
+            "status": "recommended"
+          }
+        }
+      ]
+    },
+    "C19": {
+      "description": "Integrate with Data Loss Prevention (DLP) solutions to scan agent outputs for sensitive data",
+      "requirements": [
+        {
+          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
+          "config": {
+            "control-id": "C19",
+            "framework": "MAESTRO",
+            "status": "recommended"
+          }
+        }
+      ]
+    },
+    "C20": {
+      "description": "Ensure logs contain full cryptographic identity and rich contextual details",
+      "requirements": [
+        {
+          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
+          "config": {
+            "control-id": "C20",
+            "framework": "MAESTRO",
+            "status": "recommended"
+          }
+        }
+      ]
+    },
+    "C21": {
+      "description": "Implement automated response playbooks (SOAR) for high confidence alerts",
+      "requirements": [
+        {
+          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
+          "config": {
+            "control-id": "C21",
+            "framework": "MAESTRO",
+            "status": "recommended"
+          }
+        }
+      ]
+    },
+    "C22": {
+      "description": "Implement resource quotas and limits (CPU, Memory, Execution time) within the agent runtime environment",
+      "requirements": [
+        {
+          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
+          "config": {
+            "control-id": "C22",
+            "framework": "MAESTRO",
+            "status": "recommended"
+          }
+        }
+      ]
+    },
+    "C23": {
+      "description": "Sanitize all agent generated output to remove or neutralize malicious code before it is displayed to users or passed to other systems",
+      "requirements": [
+        {
+          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
+          "config": {
+            "control-id": "C23",
+            "framework": "MAESTRO",
+            "status": "recommended"
+          }
+        }
+      ]
+    },
+    "C24": {
+      "description": "Encrypt sensitive data, including models, both at rest and in transit",
+      "requirements": [
+        {
+          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
+          "config": {
+            "control-id": "C24",
+            "framework": "MAESTRO",
+            "status": "recommended"
+          }
+        }
+      ]
+    },
+    "C25": {
+      "description": "Implement a strict vetting and scanning process for all new models and components before they are registered in the platform",
+      "requirements": [
+        {
+          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
+          "config": {
+            "control-id": "C25",
+            "framework": "MAESTRO",
+            "status": "recommended"
+          }
+        }
+      ]
+    },
+    "C26": {
+      "description": "Enforce strict, non-bypassable workflows for tasks that require human supervision",
+      "requirements": [
+        {
+          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
+          "config": {
+            "control-id": "C26",
+            "framework": "MAESTRO",
+            "status": "recommended"
+          }
+        }
+      ]
+    },
+    "C27": {
+      "description": "Implement a multi source feedback engine that aggregates and weighs signals from diverese sources (explicit user rating, implicit behavior, automated evaluation) to generate a trusted score for agent interactions",
+      "requirements": [
+        {
+          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
+          "config": {
+            "control-id": "C27",
+            "framework": "MAESTRO",
+            "status": "recommended"
+          }
+        }
+      ]
+    }
+  },
+  "nodes": [
+    {
+      "unique-id": "maestro-threat-model",
+      "node-type": "ecosystem",
+      "name": "MAESTRO Threat Model",
+      "description": "Top-level threat model container for the multi-agent reference architecture."
+    },
+    {
+      "unique-id": "user-interaction-layer",
+      "node-type": "system",
+      "name": "User Interaction Layer",
+      "description": "Threat domain covering user access, input handling, and output exposure."
+    },
+    {
+      "unique-id": "agent-gateway-layer",
+      "node-type": "system",
+      "name": "Agent Gateway Layer",
+      "description": "Threat domain covering registry integrity, ingress enforcement, and policy controls."
+    },
+    {
+      "unique-id": "agent-layer",
+      "node-type": "system",
+      "name": "Agent Layer",
+      "description": "Threat domain covering multi-agent coordination, runtime isolation, and tool execution."
+    },
+    {
+      "unique-id": "knowledge-layer",
+      "node-type": "system",
+      "name": "Knowledge Layer",
+      "description": "Threat domain covering grounding source integrity and confidentiality."
+    },
+    {
+      "unique-id": "llm-layer",
+      "node-type": "system",
+      "name": "LLM Layer",
+      "description": "Threat domain covering model governance, prompt integrity, and model protection."
+    },
+    {
+      "unique-id": "mcp-layer",
+      "node-type": "system",
+      "name": "MCP Layer",
+      "description": "Threat domain covering external tool connectivity, registry integrity, and gateway mediation."
+    },
+    {
+      "unique-id": "evaluation-layer",
+      "node-type": "system",
+      "name": "Evaluation Layer",
+      "description": "Threat domain covering feedback trust and human supervision enforcement."
+    },
+    {
+      "unique-id": "observability-layer",
+      "node-type": "system",
+      "name": "Observability Layer",
+      "description": "Threat domain covering telemetry integrity and alert signal quality."
+    },
+    {
+      "unique-id": "T1",
+      "node-type": "threat",
+      "name": "T1 Malicious User Input",
+      "description": "A user intentionally provides malicious input to exploit the system, such as prompt injection, jailbreaking, or attempts to cause harmful actions.",
+      "metadata": {
+        "threat-id": "T1",
+        "layer": "User Interaction Layer",
+        "mitigated-by": ["C1", "C2", "C3"]
+      }
+    },
+    {
+      "unique-id": "T2",
+      "node-type": "threat",
+      "name": "T2 User Impersonation",
+      "description": "An attacker impersonates a legitimate user to gain unauthorized access.",
+      "metadata": {
+        "threat-id": "T2",
+        "layer": "User Interaction Layer",
+        "mitigated-by": ["C4", "C5"]
+      }
+    },
+    {
+      "unique-id": "T3",
+      "node-type": "threat",
+      "name": "T3 Denial of Service (DoS)",
+      "description": "A malicious user floods the application with a high volume of requests, overwhelming the system.",
+      "metadata": {
+        "threat-id": "T3",
+        "layer": "User Interaction Layer",
+        "mitigated-by": ["C6", "C7"]
+      }
+    },
+    {
+      "unique-id": "T4",
+      "node-type": "threat",
+      "name": "T4 Insecure Output Generation",
+      "description": "An agent generates output that is either malicious or contains sensitive data that should not be exposed.",
+      "metadata": {
+        "threat-id": "T4",
+        "layer": "User Interaction Layer",
+        "mitigated-by": ["C19", "C23"]
+      }
+    },
+    {
+      "unique-id": "T5",
+      "node-type": "threat",
+      "name": "T5 Agent Registry Poisoning",
+      "description": "An attacker compromises the agent registry to list malicious agents.",
+      "metadata": {
+        "threat-id": "T5",
+        "layer": "Agent Gateway Layer",
+        "mitigated-by": ["C8", "C9", "C10"]
+      }
+    },
+    {
+      "unique-id": "T6",
+      "node-type": "threat",
+      "name": "T6 Gateway Bypass",
+      "description": "An attacker bypasses the agent gateway to interact directly with the agent layer.",
+      "metadata": {
+        "threat-id": "T6",
+        "layer": "Agent Gateway Layer",
+        "mitigated-by": ["C11", "C12"]
+      }
+    },
+    {
+      "unique-id": "T7",
+      "node-type": "threat",
+      "name": "T7 Policy Evasion",
+      "description": "An attacker crafts requests that evade gateway policies.",
+      "metadata": {
+        "threat-id": "T7",
+        "layer": "Agent Gateway Layer",
+        "mitigated-by": ["C5", "C13"]
+      }
+    },
+    {
+      "unique-id": "T8",
+      "node-type": "threat",
+      "name": "T8 Goal Manipulation",
+      "description": "An adversary manipulates an agent goal, causing harmful actions.",
+      "metadata": {
+        "threat-id": "T8",
+        "layer": "Agent Layer",
+        "mitigated-by": ["C1", "C14", "C15"]
+      }
+    },
+    {
+      "unique-id": "T9",
+      "node-type": "threat",
+      "name": "T9 Compromise of a Supervisor Agent",
+      "description": "An attacker gains control of a supervisor agent and can influence subordinate agents.",
+      "metadata": {
+        "threat-id": "T9",
+        "layer": "Agent Layer",
+        "mitigated-by": ["C11", "C14", "C16"]
+      }
+    },
+    {
+      "unique-id": "T10",
+      "node-type": "threat",
+      "name": "T10 Insecure Tool Execution",
+      "description": "A compromised agent uses a tool to perform malicious actions.",
+      "metadata": {
+        "threat-id": "T10",
+        "layer": "Agent Layer",
+        "mitigated-by": ["C1", "C14", "C17"]
+      }
+    },
+    {
+      "unique-id": "T11",
+      "node-type": "threat",
+      "name": "T11 Agent Resource Exhaustion",
+      "description": "An agent is tricked into computationally expensive tasks that consume excessive resources.",
+      "metadata": {
+        "threat-id": "T11",
+        "layer": "Agent Layer",
+        "mitigated-by": ["C15", "C22"]
+      }
+    },
+    {
+      "unique-id": "T12",
+      "node-type": "threat",
+      "name": "T12 Inter Agent Compromise",
+      "description": "A compromised agent attempts to attack or influence other agents in the same environment.",
+      "metadata": {
+        "threat-id": "T12",
+        "layer": "Agent Layer",
+        "mitigated-by": ["C5", "C11", "C14"]
+      }
+    },
+    {
+      "unique-id": "T13",
+      "node-type": "threat",
+      "name": "T13 Data Poisoning",
+      "description": "An attacker injects malicious information into knowledge bases.",
+      "metadata": {
+        "threat-id": "T13",
+        "layer": "Knowledge Layer",
+        "mitigated-by": ["C8", "C18"]
+      }
+    },
+    {
+      "unique-id": "T14",
+      "node-type": "threat",
+      "name": "T14 Data Leakage",
+      "description": "An agent leaks sensitive information from the knowledge layer.",
+      "metadata": {
+        "threat-id": "T14",
+        "layer": "Knowledge Layer",
+        "mitigated-by": ["C8", "C19", "C24"]
+      }
+    },
+    {
+      "unique-id": "T15",
+      "node-type": "threat",
+      "name": "T15 Model Theft",
+      "description": "An attacker gains unauthorized access and exfiltrates a proprietary language model.",
+      "metadata": {
+        "threat-id": "T15",
+        "layer": "LLM Layer",
+        "mitigated-by": ["C5", "C8", "C24"]
+      }
+    },
+    {
+      "unique-id": "T16",
+      "node-type": "threat",
+      "name": "T16 Malicious Model Registration",
+      "description": "An attacker registers a malicious model in the model registry.",
+      "metadata": {
+        "threat-id": "T16",
+        "layer": "LLM Layer",
+        "mitigated-by": ["C10", "C25"]
+      }
+    },
+    {
+      "unique-id": "T17",
+      "node-type": "threat",
+      "name": "T17 Prompt Injection",
+      "description": "An attacker crafts a prompt that causes the LLM to ignore instructions and generate harmful output.",
+      "metadata": {
+        "threat-id": "T17",
+        "layer": "LLM Layer",
+        "mitigated-by": ["C2"]
+      }
+    },
+    {
+      "unique-id": "T18",
+      "node-type": "threat",
+      "name": "T18 Compromised MCP Server",
+      "description": "An attacker compromises an MCP server to intercept or manipulate data.",
+      "metadata": {
+        "threat-id": "T18",
+        "layer": "MCP Layer",
+        "mitigated-by": ["C10", "C11", "C12", "C24"]
+      }
+    },
+    {
+      "unique-id": "T19",
+      "node-type": "threat",
+      "name": "T19 MCP Registry Poisoning",
+      "description": "An attacker compromises the MCP server registry to list malicious servers.",
+      "metadata": {
+        "threat-id": "T19",
+        "layer": "MCP Layer",
+        "mitigated-by": ["C8", "C9", "C10"]
+      }
+    },
+    {
+      "unique-id": "T20",
+      "node-type": "threat",
+      "name": "T20 MCP Gateway Bypass",
+      "description": "An attacker bypasses the MCP gateway to interact directly with MCP servers.",
+      "metadata": {
+        "threat-id": "T20",
+        "layer": "MCP Layer",
+        "mitigated-by": ["C11", "C12"]
+      }
+    },
+    {
+      "unique-id": "T21",
+      "node-type": "threat",
+      "name": "T21 Feedback Manipulation",
+      "description": "An attacker provides false or misleading feedback to distort system learning.",
+      "metadata": {
+        "threat-id": "T21",
+        "layer": "Evaluation Layer",
+        "mitigated-by": ["C5", "C27"]
+      }
+    },
+    {
+      "unique-id": "T22",
+      "node-type": "threat",
+      "name": "T22 Bypassing Human Supervision",
+      "description": "An attacker finds a way to bypass human supervision for sensitive tasks.",
+      "metadata": {
+        "threat-id": "T22",
+        "layer": "Evaluation Layer",
+        "mitigated-by": ["C9", "C26"]
+      }
+    },
+    {
+      "unique-id": "T23",
+      "node-type": "threat",
+      "name": "T23 Log Tampering",
+      "description": "An attacker modifies or deletes logs to hide malicious activities.",
+      "metadata": {
+        "threat-id": "T23",
+        "layer": "Observability Layer",
+        "mitigated-by": ["C9", "C20"]
+      }
+    },
+    {
+      "unique-id": "T24",
+      "node-type": "threat",
+      "name": "T24 Alert Fatigue",
+      "description": "The system generates excessive false positive alerts, causing real events to be missed.",
+      "metadata": {
+        "threat-id": "T24",
+        "layer": "Observability Layer",
+        "mitigated-by": ["C21"]
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "unique-id": "rel-threat-model-composed-of-layers",
+      "description": "Defines the layered scope of the threat model.",
+      "relationship-type": {
+        "composed-of": {
+          "container": "maestro-threat-model",
+          "nodes": [
+            "user-interaction-layer",
+            "agent-gateway-layer",
+            "agent-layer",
+            "knowledge-layer",
+            "llm-layer",
+            "mcp-layer",
+            "evaluation-layer",
+            "observability-layer"
+          ]
+        }
+      }
+    },
+    {
+      "unique-id": "rel-user-interaction-threats",
+      "description": "Threats identified in the user interaction layer.",
+      "relationship-type": {
+        "composed-of": {
+          "container": "user-interaction-layer",
+          "nodes": ["T1", "T2", "T3", "T4"]
+        }
+      }
+    },
+    {
+      "unique-id": "rel-agent-gateway-threats",
+      "description": "Threats identified in the agent gateway layer.",
+      "relationship-type": {
+        "composed-of": {
+          "container": "agent-gateway-layer",
+          "nodes": ["T5", "T6", "T7"]
+        }
+      }
+    },
+    {
+      "unique-id": "rel-agent-layer-threats",
+      "description": "Threats identified in the agent layer.",
+      "relationship-type": {
+        "composed-of": {
+          "container": "agent-layer",
+          "nodes": ["T8", "T9", "T10", "T11", "T12"]
+        }
+      }
+    },
+    {
+      "unique-id": "rel-knowledge-layer-threats",
+      "description": "Threats identified in the knowledge layer.",
+      "relationship-type": {
+        "composed-of": {
+          "container": "knowledge-layer",
+          "nodes": ["T13", "T14"]
+        }
+      }
+    },
+    {
+      "unique-id": "rel-llm-layer-threats",
+      "description": "Threats identified in the LLM layer.",
+      "relationship-type": {
+        "composed-of": {
+          "container": "llm-layer",
+          "nodes": ["T15", "T16", "T17"]
+        }
+      }
+    },
+    {
+      "unique-id": "rel-mcp-layer-threats",
+      "description": "Threats identified in the MCP layer.",
+      "relationship-type": {
+        "composed-of": {
+          "container": "mcp-layer",
+          "nodes": ["T18", "T19", "T20"]
+        }
+      }
+    },
+    {
+      "unique-id": "rel-evaluation-layer-threats",
+      "description": "Threats identified in the evaluation layer.",
+      "relationship-type": {
+        "composed-of": {
+          "container": "evaluation-layer",
+          "nodes": ["T21", "T22"]
+        }
+      }
+    },
+    {
+      "unique-id": "rel-observability-layer-threats",
+      "description": "Threats identified in the observability layer.",
+      "relationship-type": {
+        "composed-of": {
+          "container": "observability-layer",
+          "nodes": ["T23", "T24"]
+        }
+      }
+    }
+  ],
+  "flows": [
+    {
+      "unique-id": "layered-threat-analysis-flow",
+      "name": "Layered Threat Analysis Flow",
+      "description": "Sequential threat-analysis coverage flow across all architecture layers.",
+      "transitions": [
+        {
+          "relationship-unique-id": "rel-user-interaction-threats",
+          "sequence-number": 1,
+          "description": "Analyze user interaction risks and controls."
+        },
+        {
+          "relationship-unique-id": "rel-agent-gateway-threats",
+          "sequence-number": 2,
+          "description": "Analyze gateway ingress and policy bypass risks."
+        },
+        {
+          "relationship-unique-id": "rel-agent-layer-threats",
+          "sequence-number": 3,
+          "description": "Analyze runtime and collaboration attack paths."
+        },
+        {
+          "relationship-unique-id": "rel-knowledge-layer-threats",
+          "sequence-number": 4,
+          "description": "Analyze poisoning and leakage risks in grounding data."
+        },
+        {
+          "relationship-unique-id": "rel-llm-layer-threats",
+          "sequence-number": 5,
+          "description": "Analyze model, registry, and inference input risks."
+        },
+        {
+          "relationship-unique-id": "rel-mcp-layer-threats",
+          "sequence-number": 6,
+          "description": "Analyze external MCP trust and mediation risks."
+        },
+        {
+          "relationship-unique-id": "rel-evaluation-layer-threats",
+          "sequence-number": 7,
+          "description": "Analyze supervision and feedback integrity risks."
+        },
+        {
+          "relationship-unique-id": "rel-observability-layer-threats",
+          "sequence-number": 8,
+          "description": "Analyze log integrity and alert-quality risks."
+        }
+      ],
+      "metadata": {
+        "threat-model-method": "MAESTRO",
+        "control-source": "tm_ma_ref_arch_jan_2026.md"
+      }
+    }
+  ]
+}
