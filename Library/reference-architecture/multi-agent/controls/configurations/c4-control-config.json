@@ -1,0 +1,18 @@
+{
+  "$schema": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+  "$id": "https://ai-governance-framework.finos.org/calm/MAESTRO/C4",
+  "control-id": "C4",
+  "control-name": "MAESTRO C4",
+  "control-description": "Integrate with an enterprise Identity Provider (IDP) enforcing Multi-Factor Authentication (MFA)",
+  "layers": [
+    "User Interaction Layer"
+  ],
+  "threats-mitigated": [
+    "T2"
+  ],
+  "reference-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
+  "implementation-guidance": {
+    "source": "tm_ma_ref_arch_jan_2026.md",
+    "usage": "Attach this control to CALM nodes, relationships, or flows where mitigation is enforced."
+  }
+}

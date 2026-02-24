@@ -1,0 +1,18 @@
+{
+  "$schema": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+  "$id": "https://ai-governance-framework.finos.org/calm/MAESTRO/C27",
+  "control-id": "C27",
+  "control-name": "MAESTRO C27",
+  "control-description": "Implement a multi source feedback engine that aggregates and weighs signals from diverese sources (explicit user rating, implicit behavior, automated evaluation) to generate a trusted score for agent interactions",
+  "layers": [
+    "Evaluation Layer"
+  ],
+  "threats-mitigated": [
+    "T21"
+  ],
+  "reference-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
+  "implementation-guidance": {
+    "source": "tm_ma_ref_arch_jan_2026.md",
+    "usage": "Attach this control to CALM nodes, relationships, or flows where mitigation is enforced."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+  "$id": "https://ai-governance-framework.finos.org/calm/MAESTRO/C7",
+  "control-id": "C7",
+  "control-name": "MAESTRO C7",
+  "control-description": "Deploy a Web Application Firewall (WAF) with rulesets to block common attack vectors",
+  "layers": [
+    "User Interaction Layer"
+  ],
+  "threats-mitigated": [
+    "T3"
+  ],
+  "reference-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
+  "implementation-guidance": {
+    "source": "tm_ma_ref_arch_jan_2026.md",
+    "usage": "Attach this control to CALM nodes, relationships, or flows where mitigation is enforced."
+  }
+}

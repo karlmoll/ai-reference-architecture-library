@@ -1,0 +1,20 @@
+{
+  "$schema": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+  "$id": "https://ai-governance-framework.finos.org/calm/MAESTRO/C19",
+  "control-id": "C19",
+  "control-name": "MAESTRO C19",
+  "control-description": "Integrate with Data Loss Prevention (DLP) solutions to scan agent outputs for sensitive data",
+  "layers": [
+    "User Interaction Layer",
+    "Knowledge Layer"
+  ],
+  "threats-mitigated": [
+    "T4",
+    "T14"
+  ],
+  "reference-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
+  "implementation-guidance": {
+    "source": "tm_ma_ref_arch_jan_2026.md",
+    "usage": "Attach this control to CALM nodes, relationships, or flows where mitigation is enforced."
+  }
+}

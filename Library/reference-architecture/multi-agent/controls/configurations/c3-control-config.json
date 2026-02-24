@@ -1,0 +1,18 @@
+{
+  "$schema": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+  "$id": "https://ai-governance-framework.finos.org/calm/MAESTRO/C3",
+  "control-id": "C3",
+  "control-name": "MAESTRO C3",
+  "control-description": "Design workflows to require human approval for high risk actions",
+  "layers": [
+    "User Interaction Layer"
+  ],
+  "threats-mitigated": [
+    "T1"
+  ],
+  "reference-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
+  "implementation-guidance": {
+    "source": "tm_ma_ref_arch_jan_2026.md",
+    "usage": "Attach this control to CALM nodes, relationships, or flows where mitigation is enforced."
+  }
+}
