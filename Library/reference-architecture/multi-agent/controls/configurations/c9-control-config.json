@@ -1,0 +1,24 @@
+{
+  "$schema": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+  "$id": "https://ai-governance-framework.finos.org/calm/MAESTRO/C9",
+  "control-id": "C9",
+  "control-name": "MAESTRO C9",
+  "control-description": "Log all critical changes to a centralized, write once, read many (WORM) system",
+  "layers": [
+    "Agent Gateway Layer",
+    "MCP Layer",
+    "Evaluation Layer",
+    "Observability Layer"
+  ],
+  "threats-mitigated": [
+    "T5",
+    "T19",
+    "T22",
+    "T23"
+  ],
+  "reference-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
+  "implementation-guidance": {
+    "source": "tm_ma_ref_arch_jan_2026.md",
+    "usage": "Attach this control to CALM nodes, relationships, or flows where mitigation is enforced."
+  }
+}

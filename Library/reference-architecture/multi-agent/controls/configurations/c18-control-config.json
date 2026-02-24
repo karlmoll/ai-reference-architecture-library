@@ -1,0 +1,18 @@
+{
+  "$schema": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+  "$id": "https://ai-governance-framework.finos.org/calm/MAESTRO/C18",
+  "control-id": "C18",
+  "control-name": "MAESTRO C18",
+  "control-description": "Implement automated data validation and sanitization pipelines for knowledge sources",
+  "layers": [
+    "Knowledge Layer"
+  ],
+  "threats-mitigated": [
+    "T13"
+  ],
+  "reference-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
+  "implementation-guidance": {
+    "source": "tm_ma_ref_arch_jan_2026.md",
+    "usage": "Attach this control to CALM nodes, relationships, or flows where mitigation is enforced."
+  }
+}

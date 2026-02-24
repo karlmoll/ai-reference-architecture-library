@@ -1,0 +1,24 @@
+{
+  "$schema": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+  "$id": "https://ai-governance-framework.finos.org/calm/MAESTRO/C11",
+  "control-id": "C11",
+  "control-name": "MAESTRO C11",
+  "control-description": "Use platform native network policies (Kubernetes network policies, Security groups) to enforce micro segmentation",
+  "layers": [
+    "Agent Gateway Layer",
+    "Agent Layer",
+    "MCP Layer"
+  ],
+  "threats-mitigated": [
+    "T6",
+    "T9",
+    "T12",
+    "T18",
+    "T20"
+  ],
+  "reference-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
+  "implementation-guidance": {
+    "source": "tm_ma_ref_arch_jan_2026.md",
+    "usage": "Attach this control to CALM nodes, relationships, or flows where mitigation is enforced."
+  }
+}

@@ -21,360 +21,11 @@
     "generated-on": "2026-02-23",
     "threat-count": 24,
     "control-count": 27,
-    "layer-count": 8
-  },
-  "controls": {
-    "C1": {
-      "description": "Implement input validation libraries and custom rules in the application layer",
-      "requirements": [
-        {
-          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
-          "config": {
-            "control-id": "C1",
-            "framework": "MAESTRO",
-            "status": "recommended"
-          }
-        }
-      ]
-    },
-    "C2": {
-      "description": "Use a specialized AI security tool, integrated as part of a gateway (Agent, MCP, or LLM gateway) or as a standalone firewall, to inspect, validate and sanitize prompts and responses for content based threats",
-      "requirements": [
-        {
-          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
-          "config": {
-            "control-id": "C2",
-            "framework": "MAESTRO",
-            "status": "recommended"
-          }
-        }
-      ]
-    },
-    "C3": {
-      "description": "Design workflows to require human approval for high risk actions",
-      "requirements": [
-        {
-          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
-          "config": {
-            "control-id": "C3",
-            "framework": "MAESTRO",
-            "status": "recommended"
-          }
-        }
-      ]
-    },
-    "C4": {
-      "description": "Integrate with an enterprise Identity Provider (IDP) enforcing Multi-Factor Authentication (MFA)",
-      "requirements": [
-        {
-          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
-          "config": {
-            "control-id": "C4",
-            "framework": "MAESTRO",
-            "status": "recommended"
-          }
-        }
-      ]
-    },
-    "C5": {
-      "description": "Feed user activity and agent logs into a security analytics platform (SIEM) for behavioral analytics and anomaly detection",
-      "requirements": [
-        {
-          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
-          "config": {
-            "control-id": "C5",
-            "framework": "MAESTRO",
-            "status": "recommended"
-          }
-        }
-      ]
-    },
-    "C6": {
-      "description": "Configure rate limiting and throttling on API endpoints",
-      "requirements": [
-        {
-          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
-          "config": {
-            "control-id": "C6",
-            "framework": "MAESTRO",
-            "status": "recommended"
-          }
-        }
-      ]
-    },
-    "C7": {
-      "description": "Deploy a Web Application Firewall (WAF) with rulesets to block common attack vectors",
-      "requirements": [
-        {
-          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
-          "config": {
-            "control-id": "C7",
-            "framework": "MAESTRO",
-            "status": "recommended"
-          }
-        }
-      ]
-    },
-    "C8": {
-      "description": "Use a Policy-as-Code engine to enforce Attribute based access control (ABAC) policies for write access",
-      "requirements": [
-        {
-          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
-          "config": {
-            "control-id": "C8",
-            "framework": "MAESTRO",
-            "status": "recommended"
-          }
-        }
-      ]
-    },
-    "C9": {
-      "description": "Log all critical changes to a centralized, write once, read many (WORM) system",
-      "requirements": [
-        {
-          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
-          "config": {
-            "control-id": "C9",
-            "framework": "MAESTRO",
-            "status": "recommended"
-          }
-        }
-      ]
-    },
-    "C10": {
-      "description": "Implement automated configuration scanning to detect unauthorized changes",
-      "requirements": [
-        {
-          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
-          "config": {
-            "control-id": "C10",
-            "framework": "MAESTRO",
-            "status": "recommended"
-          }
-        }
-      ]
-    },
-    "C11": {
-      "description": "Use platform native network policies (Kubernetes network policies, Security groups) to enforce micro segmentation",
-      "requirements": [
-        {
-          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
-          "config": {
-            "control-id": "C11",
-            "framework": "MAESTRO",
-            "status": "recommended"
-          }
-        }
-      ]
-    },
-    "C12": {
-      "description": "Enforce mutual TLS (mTLS) for all connections using strong, verifiable workload identities (SPIFFE SVIDs)",
-      "requirements": [
-        {
-          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
-          "config": {
-            "control-id": "C12",
-            "framework": "MAESTRO",
-            "status": "recommended"
-          }
-        }
-      ]
-    },
-    "C13": {
-      "description": "Manage and version control all security policies (for authorization, content, behavior) as code in a version control system (Git)",
-      "requirements": [
-        {
-          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
-          "config": {
-            "control-id": "C13",
-            "framework": "MAESTRO",
-            "status": "recommended"
-          }
-        }
-      ]
-    },
-    "C14": {
-      "description": "Use sandboxing or containerization technologies to isolate agent processes and tool execution",
-      "requirements": [
-        {
-          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
-          "config": {
-            "control-id": "C14",
-            "framework": "MAESTRO",
-            "status": "recommended"
-          }
-        }
-      ]
-    },
-    "C15": {
-      "description": "Implement runtime monitoring to detect and alert on anomalous agent behavior or goal deviation",
-      "requirements": [
-        {
-          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
-          "config": {
-            "control-id": "C15",
-            "framework": "MAESTRO",
-            "status": "recommended"
-          }
-        }
-      ]
-    },
-    "C16": {
-      "description": "Ensure child agents are created with a scoped, delegated workload identity and a subset of the parent's permissions",
-      "requirements": [
-        {
-          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
-          "config": {
-            "control-id": "C16",
-            "framework": "MAESTRO",
-            "status": "recommended"
-          }
-        }
-      ]
-    },
-    "C17": {
-      "description": "Grant Just-in-Time (JIT), task scoped permission for tool execution",
-      "requirements": [
-        {
-          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
-          "config": {
-            "control-id": "C17",
-            "framework": "MAESTRO",
-            "status": "recommended"
-          }
-        }
-      ]
-    },
-    "C18": {
-      "description": "Implement automated data validation and sanitization pipelines for knowledge sources",
-      "requirements": [
-        {
-          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
-          "config": {
-            "control-id": "C18",
-            "framework": "MAESTRO",
-            "status": "recommended"
-          }
-        }
-      ]
-    },
-    "C19": {
-      "description": "Integrate with Data Loss Prevention (DLP) solutions to scan agent outputs for sensitive data",
-      "requirements": [
-        {
-          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
-          "config": {
-            "control-id": "C19",
-            "framework": "MAESTRO",
-            "status": "recommended"
-          }
-        }
-      ]
-    },
-    "C20": {
-      "description": "Ensure logs contain full cryptographic identity and rich contextual details",
-      "requirements": [
-        {
-          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
-          "config": {
-            "control-id": "C20",
-            "framework": "MAESTRO",
-            "status": "recommended"
-          }
-        }
-      ]
-    },
-    "C21": {
-      "description": "Implement automated response playbooks (SOAR) for high confidence alerts",
-      "requirements": [
-        {
-          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
-          "config": {
-            "control-id": "C21",
-            "framework": "MAESTRO",
-            "status": "recommended"
-          }
-        }
-      ]
-    },
-    "C22": {
-      "description": "Implement resource quotas and limits (CPU, Memory, Execution time) within the agent runtime environment",
-      "requirements": [
-        {
-          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
-          "config": {
-            "control-id": "C22",
-            "framework": "MAESTRO",
-            "status": "recommended"
-          }
-        }
-      ]
-    },
-    "C23": {
-      "description": "Sanitize all agent generated output to remove or neutralize malicious code before it is displayed to users or passed to other systems",
-      "requirements": [
-        {
-          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
-          "config": {
-            "control-id": "C23",
-            "framework": "MAESTRO",
-            "status": "recommended"
-          }
-        }
-      ]
-    },
-    "C24": {
-      "description": "Encrypt sensitive data, including models, both at rest and in transit",
-      "requirements": [
-        {
-          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
-          "config": {
-            "control-id": "C24",
-            "framework": "MAESTRO",
-            "status": "recommended"
-          }
-        }
-      ]
-    },
-    "C25": {
-      "description": "Implement a strict vetting and scanning process for all new models and components before they are registered in the platform",
-      "requirements": [
-        {
-          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
-          "config": {
-            "control-id": "C25",
-            "framework": "MAESTRO",
-            "status": "recommended"
-          }
-        }
-      ]
-    },
-    "C26": {
-      "description": "Enforce strict, non-bypassable workflows for tasks that require human supervision",
-      "requirements": [
-        {
-          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
-          "config": {
-            "control-id": "C26",
-            "framework": "MAESTRO",
-            "status": "recommended"
-          }
-        }
-      ]
-    },
-    "C27": {
-      "description": "Implement a multi source feedback engine that aggregates and weighs signals from diverese sources (explicit user rating, implicit behavior, automated evaluation) to generate a trusted score for agent interactions",
-      "requirements": [
-        {
-          "requirement-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
-          "config": {
-            "control-id": "C27",
-            "framework": "MAESTRO",
-            "status": "recommended"
-          }
-        }
-      ]
-    }
+    "layer-count": 8,
+    "control-framework": "MAESTRO",
+    "control-requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+    "control-file-mapping": "file-mappings.json",
+    "control-config-url-prefix": "https://ai-governance-framework.finos.org/calm/MAESTRO/"
   },
   "nodes": [
     {
@@ -387,49 +38,488 @@
       "unique-id": "user-interaction-layer",
       "node-type": "system",
       "name": "User Interaction Layer",
-      "description": "Threat domain covering user access, input handling, and output exposure."
+      "description": "Threat domain covering user access, input handling, and output exposure.",
+      "controls": {
+        "C1": {
+          "description": "Implement input validation libraries and custom rules in the application layer",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C1"
+            }
+          ]
+        },
+        "C2": {
+          "description": "Use a specialized AI security tool, integrated as part of a gateway (Agent, MCP, or LLM gateway) or as a standalone firewall, to inspect, validate and sanitize prompts and responses for content based threats",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C2"
+            }
+          ]
+        },
+        "C3": {
+          "description": "Design workflows to require human approval for high risk actions",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C3"
+            }
+          ]
+        },
+        "C4": {
+          "description": "Integrate with an enterprise Identity Provider (IDP) enforcing Multi-Factor Authentication (MFA)",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C4"
+            }
+          ]
+        },
+        "C5": {
+          "description": "Feed user activity and agent logs into a security analytics platform (SIEM) for behavioral analytics and anomaly detection",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C5"
+            }
+          ]
+        },
+        "C6": {
+          "description": "Configure rate limiting and throttling on API endpoints",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C6"
+            }
+          ]
+        },
+        "C7": {
+          "description": "Deploy a Web Application Firewall (WAF) with rulesets to block common attack vectors",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C7"
+            }
+          ]
+        },
+        "C19": {
+          "description": "Integrate with Data Loss Prevention (DLP) solutions to scan agent outputs for sensitive data",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C19"
+            }
+          ]
+        },
+        "C23": {
+          "description": "Sanitize all agent generated output to remove or neutralize malicious code before it is displayed to users or passed to other systems",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C23"
+            }
+          ]
+        }
+      }
     },
     {
       "unique-id": "agent-gateway-layer",
       "node-type": "system",
       "name": "Agent Gateway Layer",
-      "description": "Threat domain covering registry integrity, ingress enforcement, and policy controls."
+      "description": "Threat domain covering registry integrity, ingress enforcement, and policy controls.",
+      "controls": {
+        "C5": {
+          "description": "Feed user activity and agent logs into a security analytics platform (SIEM) for behavioral analytics and anomaly detection",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C5"
+            }
+          ]
+        },
+        "C8": {
+          "description": "Use a Policy-as-Code engine to enforce Attribute based access control (ABAC) policies for write access",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C8"
+            }
+          ]
+        },
+        "C9": {
+          "description": "Log all critical changes to a centralized, write once, read many (WORM) system",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C9"
+            }
+          ]
+        },
+        "C10": {
+          "description": "Implement automated configuration scanning to detect unauthorized changes",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C10"
+            }
+          ]
+        },
+        "C11": {
+          "description": "Use platform native network policies (Kubernetes network policies, Security groups) to enforce micro segmentation",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C11"
+            }
+          ]
+        },
+        "C12": {
+          "description": "Enforce mutual TLS (mTLS) for all connections using strong, verifiable workload identities (SPIFFE SVIDs)",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C12"
+            }
+          ]
+        },
+        "C13": {
+          "description": "Manage and version control all security policies (for authorization, content, behavior) as code in a version control system (Git)",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C13"
+            }
+          ]
+        }
+      }
     },
     {
       "unique-id": "agent-layer",
       "node-type": "system",
       "name": "Agent Layer",
-      "description": "Threat domain covering multi-agent coordination, runtime isolation, and tool execution."
+      "description": "Threat domain covering multi-agent coordination, runtime isolation, and tool execution.",
+      "controls": {
+        "C1": {
+          "description": "Implement input validation libraries and custom rules in the application layer",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C1"
+            }
+          ]
+        },
+        "C5": {
+          "description": "Feed user activity and agent logs into a security analytics platform (SIEM) for behavioral analytics and anomaly detection",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C5"
+            }
+          ]
+        },
+        "C11": {
+          "description": "Use platform native network policies (Kubernetes network policies, Security groups) to enforce micro segmentation",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C11"
+            }
+          ]
+        },
+        "C14": {
+          "description": "Use sandboxing or containerization technologies to isolate agent processes and tool execution",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C14"
+            }
+          ]
+        },
+        "C15": {
+          "description": "Implement runtime monitoring to detect and alert on anomalous agent behavior or goal deviation",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C15"
+            }
+          ]
+        },
+        "C16": {
+          "description": "Ensure child agents are created with a scoped, delegated workload identity and a subset of the parent's permissions",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C16"
+            }
+          ]
+        },
+        "C17": {
+          "description": "Grant Just-in-Time (JIT), task scoped permission for tool execution",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C17"
+            }
+          ]
+        },
+        "C22": {
+          "description": "Implement resource quotas and limits (CPU, Memory, Execution time) within the agent runtime environment",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C22"
+            }
+          ]
+        }
+      }
     },
     {
       "unique-id": "knowledge-layer",
       "node-type": "system",
       "name": "Knowledge Layer",
-      "description": "Threat domain covering grounding source integrity and confidentiality."
+      "description": "Threat domain covering grounding source integrity and confidentiality.",
+      "controls": {
+        "C8": {
+          "description": "Use a Policy-as-Code engine to enforce Attribute based access control (ABAC) policies for write access",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C8"
+            }
+          ]
+        },
+        "C18": {
+          "description": "Implement automated data validation and sanitization pipelines for knowledge sources",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C18"
+            }
+          ]
+        },
+        "C19": {
+          "description": "Integrate with Data Loss Prevention (DLP) solutions to scan agent outputs for sensitive data",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C19"
+            }
+          ]
+        },
+        "C24": {
+          "description": "Encrypt sensitive data, including models, both at rest and in transit",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C24"
+            }
+          ]
+        }
+      }
     },
     {
       "unique-id": "llm-layer",
       "node-type": "system",
       "name": "LLM Layer",
-      "description": "Threat domain covering model governance, prompt integrity, and model protection."
+      "description": "Threat domain covering model governance, prompt integrity, and model protection.",
+      "controls": {
+        "C2": {
+          "description": "Use a specialized AI security tool, integrated as part of a gateway (Agent, MCP, or LLM gateway) or as a standalone firewall, to inspect, validate and sanitize prompts and responses for content based threats",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C2"
+            }
+          ]
+        },
+        "C5": {
+          "description": "Feed user activity and agent logs into a security analytics platform (SIEM) for behavioral analytics and anomaly detection",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C5"
+            }
+          ]
+        },
+        "C8": {
+          "description": "Use a Policy-as-Code engine to enforce Attribute based access control (ABAC) policies for write access",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C8"
+            }
+          ]
+        },
+        "C10": {
+          "description": "Implement automated configuration scanning to detect unauthorized changes",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C10"
+            }
+          ]
+        },
+        "C24": {
+          "description": "Encrypt sensitive data, including models, both at rest and in transit",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C24"
+            }
+          ]
+        },
+        "C25": {
+          "description": "Implement a strict vetting and scanning process for all new models and components before they are registered in the platform",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C25"
+            }
+          ]
+        }
+      }
     },
     {
       "unique-id": "mcp-layer",
       "node-type": "system",
       "name": "MCP Layer",
-      "description": "Threat domain covering external tool connectivity, registry integrity, and gateway mediation."
+      "description": "Threat domain covering external tool connectivity, registry integrity, and gateway mediation.",
+      "controls": {
+        "C8": {
+          "description": "Use a Policy-as-Code engine to enforce Attribute based access control (ABAC) policies for write access",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C8"
+            }
+          ]
+        },
+        "C9": {
+          "description": "Log all critical changes to a centralized, write once, read many (WORM) system",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C9"
+            }
+          ]
+        },
+        "C10": {
+          "description": "Implement automated configuration scanning to detect unauthorized changes",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C10"
+            }
+          ]
+        },
+        "C11": {
+          "description": "Use platform native network policies (Kubernetes network policies, Security groups) to enforce micro segmentation",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C11"
+            }
+          ]
+        },
+        "C12": {
+          "description": "Enforce mutual TLS (mTLS) for all connections using strong, verifiable workload identities (SPIFFE SVIDs)",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C12"
+            }
+          ]
+        },
+        "C24": {
+          "description": "Encrypt sensitive data, including models, both at rest and in transit",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C24"
+            }
+          ]
+        }
+      }
     },
     {
       "unique-id": "evaluation-layer",
       "node-type": "system",
       "name": "Evaluation Layer",
-      "description": "Threat domain covering feedback trust and human supervision enforcement."
+      "description": "Threat domain covering feedback trust and human supervision enforcement.",
+      "controls": {
+        "C5": {
+          "description": "Feed user activity and agent logs into a security analytics platform (SIEM) for behavioral analytics and anomaly detection",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C5"
+            }
+          ]
+        },
+        "C9": {
+          "description": "Log all critical changes to a centralized, write once, read many (WORM) system",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C9"
+            }
+          ]
+        },
+        "C26": {
+          "description": "Enforce strict, non-bypassable workflows for tasks that require human supervision",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C26"
+            }
+          ]
+        },
+        "C27": {
+          "description": "Implement a multi source feedback engine that aggregates and weighs signals from diverese sources (explicit user rating, implicit behavior, automated evaluation) to generate a trusted score for agent interactions",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C27"
+            }
+          ]
+        }
+      }
     },
     {
       "unique-id": "observability-layer",
       "node-type": "system",
       "name": "Observability Layer",
-      "description": "Threat domain covering telemetry integrity and alert signal quality."
+      "description": "Threat domain covering telemetry integrity and alert signal quality.",
+      "controls": {
+        "C9": {
+          "description": "Log all critical changes to a centralized, write once, read many (WORM) system",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C9"
+            }
+          ]
+        },
+        "C20": {
+          "description": "Ensure logs contain full cryptographic identity and rich contextual details",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C20"
+            }
+          ]
+        },
+        "C21": {
+          "description": "Implement automated response playbooks (SOAR) for high confidence alerts",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C21"
+            }
+          ]
+        }
+      }
     },
     {
       "unique-id": "T1",
@@ -439,7 +529,40 @@
       "metadata": {
         "threat-id": "T1",
         "layer": "User Interaction Layer",
-        "mitigated-by": ["C1", "C2", "C3"]
+        "mitigated-by": [
+          "C1",
+          "C2",
+          "C3"
+        ]
+      },
+      "controls": {
+        "C1": {
+          "description": "Implement input validation libraries and custom rules in the application layer",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C1"
+            }
+          ]
+        },
+        "C2": {
+          "description": "Use a specialized AI security tool, integrated as part of a gateway (Agent, MCP, or LLM gateway) or as a standalone firewall, to inspect, validate and sanitize prompts and responses for content based threats",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C2"
+            }
+          ]
+        },
+        "C3": {
+          "description": "Design workflows to require human approval for high risk actions",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C3"
+            }
+          ]
+        }
       }
     },
     {
@@ -450,7 +573,30 @@
       "metadata": {
         "threat-id": "T2",
         "layer": "User Interaction Layer",
-        "mitigated-by": ["C4", "C5"]
+        "mitigated-by": [
+          "C4",
+          "C5"
+        ]
+      },
+      "controls": {
+        "C4": {
+          "description": "Integrate with an enterprise Identity Provider (IDP) enforcing Multi-Factor Authentication (MFA)",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C4"
+            }
+          ]
+        },
+        "C5": {
+          "description": "Feed user activity and agent logs into a security analytics platform (SIEM) for behavioral analytics and anomaly detection",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C5"
+            }
+          ]
+        }
       }
     },
     {
@@ -461,7 +607,30 @@
       "metadata": {
         "threat-id": "T3",
         "layer": "User Interaction Layer",
-        "mitigated-by": ["C6", "C7"]
+        "mitigated-by": [
+          "C6",
+          "C7"
+        ]
+      },
+      "controls": {
+        "C6": {
+          "description": "Configure rate limiting and throttling on API endpoints",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C6"
+            }
+          ]
+        },
+        "C7": {
+          "description": "Deploy a Web Application Firewall (WAF) with rulesets to block common attack vectors",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C7"
+            }
+          ]
+        }
       }
     },
     {
@@ -472,7 +641,30 @@
       "metadata": {
         "threat-id": "T4",
         "layer": "User Interaction Layer",
-        "mitigated-by": ["C19", "C23"]
+        "mitigated-by": [
+          "C19",
+          "C23"
+        ]
+      },
+      "controls": {
+        "C19": {
+          "description": "Integrate with Data Loss Prevention (DLP) solutions to scan agent outputs for sensitive data",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C19"
+            }
+          ]
+        },
+        "C23": {
+          "description": "Sanitize all agent generated output to remove or neutralize malicious code before it is displayed to users or passed to other systems",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C23"
+            }
+          ]
+        }
       }
     },
     {
@@ -483,7 +675,40 @@
       "metadata": {
         "threat-id": "T5",
         "layer": "Agent Gateway Layer",
-        "mitigated-by": ["C8", "C9", "C10"]
+        "mitigated-by": [
+          "C8",
+          "C9",
+          "C10"
+        ]
+      },
+      "controls": {
+        "C8": {
+          "description": "Use a Policy-as-Code engine to enforce Attribute based access control (ABAC) policies for write access",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C8"
+            }
+          ]
+        },
+        "C9": {
+          "description": "Log all critical changes to a centralized, write once, read many (WORM) system",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C9"
+            }
+          ]
+        },
+        "C10": {
+          "description": "Implement automated configuration scanning to detect unauthorized changes",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C10"
+            }
+          ]
+        }
       }
     },
     {
@@ -494,7 +719,30 @@
       "metadata": {
         "threat-id": "T6",
         "layer": "Agent Gateway Layer",
-        "mitigated-by": ["C11", "C12"]
+        "mitigated-by": [
+          "C11",
+          "C12"
+        ]
+      },
+      "controls": {
+        "C11": {
+          "description": "Use platform native network policies (Kubernetes network policies, Security groups) to enforce micro segmentation",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C11"
+            }
+          ]
+        },
+        "C12": {
+          "description": "Enforce mutual TLS (mTLS) for all connections using strong, verifiable workload identities (SPIFFE SVIDs)",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C12"
+            }
+          ]
+        }
       }
     },
     {
@@ -505,7 +753,30 @@
       "metadata": {
         "threat-id": "T7",
         "layer": "Agent Gateway Layer",
-        "mitigated-by": ["C5", "C13"]
+        "mitigated-by": [
+          "C5",
+          "C13"
+        ]
+      },
+      "controls": {
+        "C5": {
+          "description": "Feed user activity and agent logs into a security analytics platform (SIEM) for behavioral analytics and anomaly detection",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C5"
+            }
+          ]
+        },
+        "C13": {
+          "description": "Manage and version control all security policies (for authorization, content, behavior) as code in a version control system (Git)",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C13"
+            }
+          ]
+        }
       }
     },
     {
@@ -516,7 +787,40 @@
       "metadata": {
         "threat-id": "T8",
         "layer": "Agent Layer",
-        "mitigated-by": ["C1", "C14", "C15"]
+        "mitigated-by": [
+          "C1",
+          "C14",
+          "C15"
+        ]
+      },
+      "controls": {
+        "C1": {
+          "description": "Implement input validation libraries and custom rules in the application layer",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C1"
+            }
+          ]
+        },
+        "C14": {
+          "description": "Use sandboxing or containerization technologies to isolate agent processes and tool execution",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C14"
+            }
+          ]
+        },
+        "C15": {
+          "description": "Implement runtime monitoring to detect and alert on anomalous agent behavior or goal deviation",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C15"
+            }
+          ]
+        }
       }
     },
     {
@@ -527,7 +831,40 @@
       "metadata": {
         "threat-id": "T9",
         "layer": "Agent Layer",
-        "mitigated-by": ["C11", "C14", "C16"]
+        "mitigated-by": [
+          "C11",
+          "C14",
+          "C16"
+        ]
+      },
+      "controls": {
+        "C11": {
+          "description": "Use platform native network policies (Kubernetes network policies, Security groups) to enforce micro segmentation",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C11"
+            }
+          ]
+        },
+        "C14": {
+          "description": "Use sandboxing or containerization technologies to isolate agent processes and tool execution",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C14"
+            }
+          ]
+        },
+        "C16": {
+          "description": "Ensure child agents are created with a scoped, delegated workload identity and a subset of the parent's permissions",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C16"
+            }
+          ]
+        }
       }
     },
     {
@@ -538,7 +875,40 @@
       "metadata": {
         "threat-id": "T10",
         "layer": "Agent Layer",
-        "mitigated-by": ["C1", "C14", "C17"]
+        "mitigated-by": [
+          "C1",
+          "C14",
+          "C17"
+        ]
+      },
+      "controls": {
+        "C1": {
+          "description": "Implement input validation libraries and custom rules in the application layer",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C1"
+            }
+          ]
+        },
+        "C14": {
+          "description": "Use sandboxing or containerization technologies to isolate agent processes and tool execution",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C14"
+            }
+          ]
+        },
+        "C17": {
+          "description": "Grant Just-in-Time (JIT), task scoped permission for tool execution",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C17"
+            }
+          ]
+        }
       }
     },
     {
@@ -549,7 +919,30 @@
       "metadata": {
         "threat-id": "T11",
         "layer": "Agent Layer",
-        "mitigated-by": ["C15", "C22"]
+        "mitigated-by": [
+          "C15",
+          "C22"
+        ]
+      },
+      "controls": {
+        "C15": {
+          "description": "Implement runtime monitoring to detect and alert on anomalous agent behavior or goal deviation",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C15"
+            }
+          ]
+        },
+        "C22": {
+          "description": "Implement resource quotas and limits (CPU, Memory, Execution time) within the agent runtime environment",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C22"
+            }
+          ]
+        }
       }
     },
     {
@@ -560,7 +953,40 @@
       "metadata": {
         "threat-id": "T12",
         "layer": "Agent Layer",
-        "mitigated-by": ["C5", "C11", "C14"]
+        "mitigated-by": [
+          "C5",
+          "C11",
+          "C14"
+        ]
+      },
+      "controls": {
+        "C5": {
+          "description": "Feed user activity and agent logs into a security analytics platform (SIEM) for behavioral analytics and anomaly detection",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C5"
+            }
+          ]
+        },
+        "C11": {
+          "description": "Use platform native network policies (Kubernetes network policies, Security groups) to enforce micro segmentation",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C11"
+            }
+          ]
+        },
+        "C14": {
+          "description": "Use sandboxing or containerization technologies to isolate agent processes and tool execution",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C14"
+            }
+          ]
+        }
       }
     },
     {
@@ -571,7 +997,30 @@
       "metadata": {
         "threat-id": "T13",
         "layer": "Knowledge Layer",
-        "mitigated-by": ["C8", "C18"]
+        "mitigated-by": [
+          "C8",
+          "C18"
+        ]
+      },
+      "controls": {
+        "C8": {
+          "description": "Use a Policy-as-Code engine to enforce Attribute based access control (ABAC) policies for write access",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C8"
+            }
+          ]
+        },
+        "C18": {
+          "description": "Implement automated data validation and sanitization pipelines for knowledge sources",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C18"
+            }
+          ]
+        }
       }
     },
     {
@@ -582,7 +1031,40 @@
       "metadata": {
         "threat-id": "T14",
         "layer": "Knowledge Layer",
-        "mitigated-by": ["C8", "C19", "C24"]
+        "mitigated-by": [
+          "C8",
+          "C19",
+          "C24"
+        ]
+      },
+      "controls": {
+        "C8": {
+          "description": "Use a Policy-as-Code engine to enforce Attribute based access control (ABAC) policies for write access",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C8"
+            }
+          ]
+        },
+        "C19": {
+          "description": "Integrate with Data Loss Prevention (DLP) solutions to scan agent outputs for sensitive data",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C19"
+            }
+          ]
+        },
+        "C24": {
+          "description": "Encrypt sensitive data, including models, both at rest and in transit",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C24"
+            }
+          ]
+        }
       }
     },
     {
@@ -593,7 +1075,40 @@
       "metadata": {
         "threat-id": "T15",
         "layer": "LLM Layer",
-        "mitigated-by": ["C5", "C8", "C24"]
+        "mitigated-by": [
+          "C5",
+          "C8",
+          "C24"
+        ]
+      },
+      "controls": {
+        "C5": {
+          "description": "Feed user activity and agent logs into a security analytics platform (SIEM) for behavioral analytics and anomaly detection",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C5"
+            }
+          ]
+        },
+        "C8": {
+          "description": "Use a Policy-as-Code engine to enforce Attribute based access control (ABAC) policies for write access",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C8"
+            }
+          ]
+        },
+        "C24": {
+          "description": "Encrypt sensitive data, including models, both at rest and in transit",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C24"
+            }
+          ]
+        }
       }
     },
     {
@@ -604,7 +1119,30 @@
       "metadata": {
         "threat-id": "T16",
         "layer": "LLM Layer",
-        "mitigated-by": ["C10", "C25"]
+        "mitigated-by": [
+          "C10",
+          "C25"
+        ]
+      },
+      "controls": {
+        "C10": {
+          "description": "Implement automated configuration scanning to detect unauthorized changes",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C10"
+            }
+          ]
+        },
+        "C25": {
+          "description": "Implement a strict vetting and scanning process for all new models and components before they are registered in the platform",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C25"
+            }
+          ]
+        }
       }
     },
     {
@@ -615,7 +1153,20 @@
       "metadata": {
         "threat-id": "T17",
         "layer": "LLM Layer",
-        "mitigated-by": ["C2"]
+        "mitigated-by": [
+          "C2"
+        ]
+      },
+      "controls": {
+        "C2": {
+          "description": "Use a specialized AI security tool, integrated as part of a gateway (Agent, MCP, or LLM gateway) or as a standalone firewall, to inspect, validate and sanitize prompts and responses for content based threats",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C2"
+            }
+          ]
+        }
       }
     },
     {
@@ -626,7 +1177,50 @@
       "metadata": {
         "threat-id": "T18",
         "layer": "MCP Layer",
-        "mitigated-by": ["C10", "C11", "C12", "C24"]
+        "mitigated-by": [
+          "C10",
+          "C11",
+          "C12",
+          "C24"
+        ]
+      },
+      "controls": {
+        "C10": {
+          "description": "Implement automated configuration scanning to detect unauthorized changes",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C10"
+            }
+          ]
+        },
+        "C11": {
+          "description": "Use platform native network policies (Kubernetes network policies, Security groups) to enforce micro segmentation",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C11"
+            }
+          ]
+        },
+        "C12": {
+          "description": "Enforce mutual TLS (mTLS) for all connections using strong, verifiable workload identities (SPIFFE SVIDs)",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C12"
+            }
+          ]
+        },
+        "C24": {
+          "description": "Encrypt sensitive data, including models, both at rest and in transit",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C24"
+            }
+          ]
+        }
       }
     },
     {
@@ -637,7 +1231,40 @@
       "metadata": {
         "threat-id": "T19",
         "layer": "MCP Layer",
-        "mitigated-by": ["C8", "C9", "C10"]
+        "mitigated-by": [
+          "C8",
+          "C9",
+          "C10"
+        ]
+      },
+      "controls": {
+        "C8": {
+          "description": "Use a Policy-as-Code engine to enforce Attribute based access control (ABAC) policies for write access",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C8"
+            }
+          ]
+        },
+        "C9": {
+          "description": "Log all critical changes to a centralized, write once, read many (WORM) system",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C9"
+            }
+          ]
+        },
+        "C10": {
+          "description": "Implement automated configuration scanning to detect unauthorized changes",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C10"
+            }
+          ]
+        }
       }
     },
     {
@@ -648,7 +1275,30 @@
       "metadata": {
         "threat-id": "T20",
         "layer": "MCP Layer",
-        "mitigated-by": ["C11", "C12"]
+        "mitigated-by": [
+          "C11",
+          "C12"
+        ]
+      },
+      "controls": {
+        "C11": {
+          "description": "Use platform native network policies (Kubernetes network policies, Security groups) to enforce micro segmentation",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C11"
+            }
+          ]
+        },
+        "C12": {
+          "description": "Enforce mutual TLS (mTLS) for all connections using strong, verifiable workload identities (SPIFFE SVIDs)",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C12"
+            }
+          ]
+        }
       }
     },
     {
@@ -659,7 +1309,30 @@
       "metadata": {
         "threat-id": "T21",
         "layer": "Evaluation Layer",
-        "mitigated-by": ["C5", "C27"]
+        "mitigated-by": [
+          "C5",
+          "C27"
+        ]
+      },
+      "controls": {
+        "C5": {
+          "description": "Feed user activity and agent logs into a security analytics platform (SIEM) for behavioral analytics and anomaly detection",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C5"
+            }
+          ]
+        },
+        "C27": {
+          "description": "Implement a multi source feedback engine that aggregates and weighs signals from diverese sources (explicit user rating, implicit behavior, automated evaluation) to generate a trusted score for agent interactions",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C27"
+            }
+          ]
+        }
       }
     },
     {
@@ -670,7 +1343,30 @@
       "metadata": {
         "threat-id": "T22",
         "layer": "Evaluation Layer",
-        "mitigated-by": ["C9", "C26"]
+        "mitigated-by": [
+          "C9",
+          "C26"
+        ]
+      },
+      "controls": {
+        "C9": {
+          "description": "Log all critical changes to a centralized, write once, read many (WORM) system",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C9"
+            }
+          ]
+        },
+        "C26": {
+          "description": "Enforce strict, non-bypassable workflows for tasks that require human supervision",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C26"
+            }
+          ]
+        }
       }
     },
     {
@@ -681,7 +1377,30 @@
       "metadata": {
         "threat-id": "T23",
         "layer": "Observability Layer",
-        "mitigated-by": ["C9", "C20"]
+        "mitigated-by": [
+          "C9",
+          "C20"
+        ]
+      },
+      "controls": {
+        "C9": {
+          "description": "Log all critical changes to a centralized, write once, read many (WORM) system",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C9"
+            }
+          ]
+        },
+        "C20": {
+          "description": "Ensure logs contain full cryptographic identity and rich contextual details",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C20"
+            }
+          ]
+        }
       }
     },
     {
@@ -692,7 +1411,20 @@
       "metadata": {
         "threat-id": "T24",
         "layer": "Observability Layer",
-        "mitigated-by": ["C21"]
+        "mitigated-by": [
+          "C21"
+        ]
+      },
+      "controls": {
+        "C21": {
+          "description": "Implement automated response playbooks (SOAR) for high confidence alerts",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C21"
+            }
+          ]
+        }
       }
     }
   ],
@@ -722,7 +1454,95 @@
       "relationship-type": {
         "composed-of": {
           "container": "user-interaction-layer",
-          "nodes": ["T1", "T2", "T3", "T4"]
+          "nodes": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ]
+        }
+      },
+      "controls": {
+        "C1": {
+          "description": "Implement input validation libraries and custom rules in the application layer",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C1"
+            }
+          ]
+        },
+        "C2": {
+          "description": "Use a specialized AI security tool, integrated as part of a gateway (Agent, MCP, or LLM gateway) or as a standalone firewall, to inspect, validate and sanitize prompts and responses for content based threats",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C2"
+            }
+          ]
+        },
+        "C3": {
+          "description": "Design workflows to require human approval for high risk actions",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C3"
+            }
+          ]
+        },
+        "C4": {
+          "description": "Integrate with an enterprise Identity Provider (IDP) enforcing Multi-Factor Authentication (MFA)",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C4"
+            }
+          ]
+        },
+        "C5": {
+          "description": "Feed user activity and agent logs into a security analytics platform (SIEM) for behavioral analytics and anomaly detection",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C5"
+            }
+          ]
+        },
+        "C6": {
+          "description": "Configure rate limiting and throttling on API endpoints",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C6"
+            }
+          ]
+        },
+        "C7": {
+          "description": "Deploy a Web Application Firewall (WAF) with rulesets to block common attack vectors",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C7"
+            }
+          ]
+        },
+        "C19": {
+          "description": "Integrate with Data Loss Prevention (DLP) solutions to scan agent outputs for sensitive data",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C19"
+            }
+          ]
+        },
+        "C23": {
+          "description": "Sanitize all agent generated output to remove or neutralize malicious code before it is displayed to users or passed to other systems",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C23"
+            }
+          ]
         }
       }
     },
@@ -732,7 +1552,76 @@
       "relationship-type": {
         "composed-of": {
           "container": "agent-gateway-layer",
-          "nodes": ["T5", "T6", "T7"]
+          "nodes": [
+            "T5",
+            "T6",
+            "T7"
+          ]
+        }
+      },
+      "controls": {
+        "C5": {
+          "description": "Feed user activity and agent logs into a security analytics platform (SIEM) for behavioral analytics and anomaly detection",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C5"
+            }
+          ]
+        },
+        "C8": {
+          "description": "Use a Policy-as-Code engine to enforce Attribute based access control (ABAC) policies for write access",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C8"
+            }
+          ]
+        },
+        "C9": {
+          "description": "Log all critical changes to a centralized, write once, read many (WORM) system",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C9"
+            }
+          ]
+        },
+        "C10": {
+          "description": "Implement automated configuration scanning to detect unauthorized changes",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C10"
+            }
+          ]
+        },
+        "C11": {
+          "description": "Use platform native network policies (Kubernetes network policies, Security groups) to enforce micro segmentation",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C11"
+            }
+          ]
+        },
+        "C12": {
+          "description": "Enforce mutual TLS (mTLS) for all connections using strong, verifiable workload identities (SPIFFE SVIDs)",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C12"
+            }
+          ]
+        },
+        "C13": {
+          "description": "Manage and version control all security policies (for authorization, content, behavior) as code in a version control system (Git)",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C13"
+            }
+          ]
         }
       }
     },
@@ -742,7 +1631,87 @@
       "relationship-type": {
         "composed-of": {
           "container": "agent-layer",
-          "nodes": ["T8", "T9", "T10", "T11", "T12"]
+          "nodes": [
+            "T8",
+            "T9",
+            "T10",
+            "T11",
+            "T12"
+          ]
+        }
+      },
+      "controls": {
+        "C1": {
+          "description": "Implement input validation libraries and custom rules in the application layer",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C1"
+            }
+          ]
+        },
+        "C5": {
+          "description": "Feed user activity and agent logs into a security analytics platform (SIEM) for behavioral analytics and anomaly detection",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C5"
+            }
+          ]
+        },
+        "C11": {
+          "description": "Use platform native network policies (Kubernetes network policies, Security groups) to enforce micro segmentation",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C11"
+            }
+          ]
+        },
+        "C14": {
+          "description": "Use sandboxing or containerization technologies to isolate agent processes and tool execution",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C14"
+            }
+          ]
+        },
+        "C15": {
+          "description": "Implement runtime monitoring to detect and alert on anomalous agent behavior or goal deviation",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C15"
+            }
+          ]
+        },
+        "C16": {
+          "description": "Ensure child agents are created with a scoped, delegated workload identity and a subset of the parent's permissions",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C16"
+            }
+          ]
+        },
+        "C17": {
+          "description": "Grant Just-in-Time (JIT), task scoped permission for tool execution",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C17"
+            }
+          ]
+        },
+        "C22": {
+          "description": "Implement resource quotas and limits (CPU, Memory, Execution time) within the agent runtime environment",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C22"
+            }
+          ]
         }
       }
     },
@@ -752,7 +1721,48 @@
       "relationship-type": {
         "composed-of": {
           "container": "knowledge-layer",
-          "nodes": ["T13", "T14"]
+          "nodes": [
+            "T13",
+            "T14"
+          ]
+        }
+      },
+      "controls": {
+        "C8": {
+          "description": "Use a Policy-as-Code engine to enforce Attribute based access control (ABAC) policies for write access",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C8"
+            }
+          ]
+        },
+        "C18": {
+          "description": "Implement automated data validation and sanitization pipelines for knowledge sources",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C18"
+            }
+          ]
+        },
+        "C19": {
+          "description": "Integrate with Data Loss Prevention (DLP) solutions to scan agent outputs for sensitive data",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C19"
+            }
+          ]
+        },
+        "C24": {
+          "description": "Encrypt sensitive data, including models, both at rest and in transit",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C24"
+            }
+          ]
         }
       }
     },
@@ -762,7 +1772,67 @@
       "relationship-type": {
         "composed-of": {
           "container": "llm-layer",
-          "nodes": ["T15", "T16", "T17"]
+          "nodes": [
+            "T15",
+            "T16",
+            "T17"
+          ]
+        }
+      },
+      "controls": {
+        "C2": {
+          "description": "Use a specialized AI security tool, integrated as part of a gateway (Agent, MCP, or LLM gateway) or as a standalone firewall, to inspect, validate and sanitize prompts and responses for content based threats",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C2"
+            }
+          ]
+        },
+        "C5": {
+          "description": "Feed user activity and agent logs into a security analytics platform (SIEM) for behavioral analytics and anomaly detection",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C5"
+            }
+          ]
+        },
+        "C8": {
+          "description": "Use a Policy-as-Code engine to enforce Attribute based access control (ABAC) policies for write access",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C8"
+            }
+          ]
+        },
+        "C10": {
+          "description": "Implement automated configuration scanning to detect unauthorized changes",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C10"
+            }
+          ]
+        },
+        "C24": {
+          "description": "Encrypt sensitive data, including models, both at rest and in transit",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C24"
+            }
+          ]
+        },
+        "C25": {
+          "description": "Implement a strict vetting and scanning process for all new models and components before they are registered in the platform",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C25"
+            }
+          ]
         }
       }
     },
@@ -772,7 +1842,67 @@
       "relationship-type": {
         "composed-of": {
           "container": "mcp-layer",
-          "nodes": ["T18", "T19", "T20"]
+          "nodes": [
+            "T18",
+            "T19",
+            "T20"
+          ]
+        }
+      },
+      "controls": {
+        "C8": {
+          "description": "Use a Policy-as-Code engine to enforce Attribute based access control (ABAC) policies for write access",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C8"
+            }
+          ]
+        },
+        "C9": {
+          "description": "Log all critical changes to a centralized, write once, read many (WORM) system",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C9"
+            }
+          ]
+        },
+        "C10": {
+          "description": "Implement automated configuration scanning to detect unauthorized changes",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C10"
+            }
+          ]
+        },
+        "C11": {
+          "description": "Use platform native network policies (Kubernetes network policies, Security groups) to enforce micro segmentation",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C11"
+            }
+          ]
+        },
+        "C12": {
+          "description": "Enforce mutual TLS (mTLS) for all connections using strong, verifiable workload identities (SPIFFE SVIDs)",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C12"
+            }
+          ]
+        },
+        "C24": {
+          "description": "Encrypt sensitive data, including models, both at rest and in transit",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C24"
+            }
+          ]
         }
       }
     },
@@ -782,7 +1912,48 @@
       "relationship-type": {
         "composed-of": {
           "container": "evaluation-layer",
-          "nodes": ["T21", "T22"]
+          "nodes": [
+            "T21",
+            "T22"
+          ]
+        }
+      },
+      "controls": {
+        "C5": {
+          "description": "Feed user activity and agent logs into a security analytics platform (SIEM) for behavioral analytics and anomaly detection",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C5"
+            }
+          ]
+        },
+        "C9": {
+          "description": "Log all critical changes to a centralized, write once, read many (WORM) system",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C9"
+            }
+          ]
+        },
+        "C26": {
+          "description": "Enforce strict, non-bypassable workflows for tasks that require human supervision",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C26"
+            }
+          ]
+        },
+        "C27": {
+          "description": "Implement a multi source feedback engine that aggregates and weighs signals from diverese sources (explicit user rating, implicit behavior, automated evaluation) to generate a trusted score for agent interactions",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C27"
+            }
+          ]
         }
       }
     },
@@ -792,7 +1963,39 @@
       "relationship-type": {
         "composed-of": {
           "container": "observability-layer",
-          "nodes": ["T23", "T24"]
+          "nodes": [
+            "T23",
+            "T24"
+          ]
+        }
+      },
+      "controls": {
+        "C9": {
+          "description": "Log all critical changes to a centralized, write once, read many (WORM) system",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C9"
+            }
+          ]
+        },
+        "C20": {
+          "description": "Ensure logs contain full cryptographic identity and rich contextual details",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C20"
+            }
+          ]
+        },
+        "C21": {
+          "description": "Implement automated response playbooks (SOAR) for high confidence alerts",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C21"
+            }
+          ]
         }
       }
     }
@@ -847,6 +2050,98 @@
       "metadata": {
         "threat-model-method": "MAESTRO",
         "control-source": "tm_ma_ref_arch_jan_2026.md"
+      },
+      "controls": {
+        "C5": {
+          "description": "Feed user activity and agent logs into a security analytics platform (SIEM) for behavioral analytics and anomaly detection",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C5"
+            }
+          ]
+        },
+        "C8": {
+          "description": "Use a Policy-as-Code engine to enforce Attribute based access control (ABAC) policies for write access",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C8"
+            }
+          ]
+        },
+        "C9": {
+          "description": "Log all critical changes to a centralized, write once, read many (WORM) system",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C9"
+            }
+          ]
+        },
+        "C10": {
+          "description": "Implement automated configuration scanning to detect unauthorized changes",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C10"
+            }
+          ]
+        },
+        "C11": {
+          "description": "Use platform native network policies (Kubernetes network policies, Security groups) to enforce micro segmentation",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C11"
+            }
+          ]
+        },
+        "C12": {
+          "description": "Enforce mutual TLS (mTLS) for all connections using strong, verifiable workload identities (SPIFFE SVIDs)",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C12"
+            }
+          ]
+        },
+        "C13": {
+          "description": "Manage and version control all security policies (for authorization, content, behavior) as code in a version control system (Git)",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C13"
+            }
+          ]
+        },
+        "C20": {
+          "description": "Ensure logs contain full cryptographic identity and rich contextual details",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C20"
+            }
+          ]
+        },
+        "C21": {
+          "description": "Implement automated response playbooks (SOAR) for high confidence alerts",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C21"
+            }
+          ]
+        },
+        "C27": {
+          "description": "Implement a multi source feedback engine that aggregates and weighs signals from diverese sources (explicit user rating, implicit behavior, automated evaluation) to generate a trusted score for agent interactions",
+          "requirements": [
+            {
+              "requirement-url": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+              "config-url": "https://ai-governance-framework.finos.org/calm/MAESTRO/C27"
+            }
+          ]
+        }
       }
     }
   ]

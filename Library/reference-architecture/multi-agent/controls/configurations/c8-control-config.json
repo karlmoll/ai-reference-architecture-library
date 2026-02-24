@@ -1,0 +1,25 @@
+{
+  "$schema": "https://ai-governance-framework.finos.org/calm/control-requirement/maestro",
+  "$id": "https://ai-governance-framework.finos.org/calm/MAESTRO/C8",
+  "control-id": "C8",
+  "control-name": "MAESTRO C8",
+  "control-description": "Use a Policy-as-Code engine to enforce Attribute based access control (ABAC) policies for write access",
+  "layers": [
+    "Agent Gateway Layer",
+    "Knowledge Layer",
+    "LLM Layer",
+    "MCP Layer"
+  ],
+  "threats-mitigated": [
+    "T5",
+    "T13",
+    "T14",
+    "T15",
+    "T19"
+  ],
+  "reference-url": "https://github.com/finos/ai-reference-architecture-library/blob/main/Library/reference-architecture/multi-agent/tm_ma_ref_arch_jan_2026.md#1-controls-definition",
+  "implementation-guidance": {
+    "source": "tm_ma_ref_arch_jan_2026.md",
+    "usage": "Attach this control to CALM nodes, relationships, or flows where mitigation is enforced."
+  }
+}
